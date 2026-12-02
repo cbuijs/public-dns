@@ -230,7 +230,6 @@
 45.151.30.16 dns.petqa.ru
 45.154.109.53 dns.ffnw.de
 45.155.37.165 cvt01.dnscry.pt
-45.159.74.1 dns1.vtelecom.am
 45.249.91.150 jhb01.dnscry.pt
 46.4.94.249 dns.3wv.de
 46.4.112.109 doh.niyawe.de
@@ -342,7 +341,6 @@
 62.3.50.42 family.dns.dremaxx.com
 62.46.42.126 cfdjb.org
 62.133.35.15 de-dus.doh.sb
-62.140.239.1 ns3.fiord.ru
 62.192.153.242 dns.dnsguard.pub
 62.192.153.243 dns.dnsguard.pub
 62.210.6.110 dns.maybe.icu
@@ -649,7 +647,6 @@
 103.87.68.194 hagezi.dns.bebasid.com oisd.dns.bebasid.com
 103.87.68.195 antivirus.bebasid.com
 103.99.133.110 isb01.dnscry.pt
-103.99.150.10 ns1.skylinkfibernet.com
 103.102.15.8 doh.max.net.id
 103.106.188.225 dns.kxy.ink
 103.108.228.15 mel01.dnscry.pt
@@ -1373,7 +1370,6 @@
 194.135.119.158 tbs01.dnscry.pt
 194.169.169.169 dns.surfsharkdns.com
 194.180.189.33 dnsdoh.art
-194.190.174.17 ns2.arktika.ru
 194.191.24.42 dns.jucker.engineering
 194.225.152.10 ns1.iranet.ir
 194.225.152.12 ns2.iranet.ir
@@ -1393,7 +1389,6 @@
 195.123.212.200 rix01.dnscry.pt
 195.123.245.19 prg01.dnscry.pt
 195.186.1.110 dns1.bluewin.ch
-195.186.1.111 dns2.bluewin.ch
 195.186.4.110 dns3.bluewin.ch
 195.186.4.111 dns4.bluewin.ch
 195.201.21.251 doh.zknt.org
@@ -1455,7 +1450,6 @@
 208.67.222.222 dns.opendns.com dns.umbrella.com resolver1.opendns.com
 208.89.60.14 axcelx-bos-1.edge.nextdns.io ipv4-axcelx-bos-1.edge.nextdns.io
 208.91.197.46 dnsenc.com
-208.93.159.30 ns3.techpro.com
 209.135.170.51 iah01.dnscry.pt
 209.182.225.103 sea01.dnscry.pt
 209.208.26.145 dns.dyn1.de
@@ -1475,7 +1469,6 @@
 212.185.200.25 dns1.conne.net
 212.227.88.232 dns.fehlsprache.de
 212.227.205.78 dns.atsilva.link
-212.230.255.1 ns2.xtratelecom.es
 213.32.25.25 dns.szpadel.ovh
 213.136.13.36 doh.kooman.org
 213.142.225.9 dnstls.mobik.com
@@ -1507,7 +1500,6 @@
 217.0.43.162 dns.telekom.de
 217.69.4.29 nsec.arnor.org
 217.91.179.72 doh.kekew.info
-217.111.114.4 ns2.superdns.de
 217.146.11.49 anexia-maa-1.edge.nextdns.io ipv4-anexia-maa-1.edge.nextdns.io
 217.146.21.59 anexia-lux-1.edge.nextdns.io ipv4-anexia-lux-1.edge.nextdns.io
 217.154.99.101 dns.mateo.ovh

@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796095233
+! Version: 1796181653
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -712,12 +712,10 @@
 ||dns1.server.my.id^
 ||dns1.techniverse.net^
 ||dns1.van.radiant.net^
-||dns1.vtelecom.am^
 ||dns10.quad9.net^
 ||dns11.quad9.net^
 ||dns12.quad9.net^
 ||dns13.quad9.net^
-||dns2.bluewin.ch^
 ||dns2.cbio.top^
 ||dns2.digitale-gesellschaft.ch^
 ||dns2.guidocioni.it^
@@ -1207,12 +1205,10 @@
 ||ns1.iranet.ir^
 ||ns1.opennameserver.org^
 ||ns1.recursive.dnsbycomodo.com^
-||ns1.skylinkfibernet.com^
 ||ns1.smartnet.kz^
 ||ns1.transtelecom.net^
 ||ns10.pasionporelruido.net^
 ||ns2.4netguides.org^
-||ns2.arktika.ru^
 ||ns2.execulink.com^
 ||ns2.flodns.net^
 ||ns2.iranet.ir^
@@ -1220,16 +1216,12 @@
 ||ns2.opennameserver.org^
 ||ns2.probe-networks.de^
 ||ns2.recursive.dnsbycomodo.com^
-||ns2.superdns.de^
 ||ns2.wtinet.net^
 ||ns2.wuyouss.com^
-||ns2.xtratelecom.es^
 ||ns3.bit-trail.nl^
 ||ns3.com^
 ||ns3.epidc.co.kr^
-||ns3.fiord.ru^
 ||ns3.opennameserver.org^
-||ns3.techpro.com^
 ||ns3.wuyouss.com^
 ||ns4.epidc.co.kr^
 ||ns4.opennameserver.org^
