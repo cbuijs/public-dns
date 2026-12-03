@@ -43,6 +43,7 @@ adguard.aa4.co.uk
 adguard.abd.ong
 adguard.ajinga.net
 adguard.alu.dog
+adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.bonis.de
 adguard.bonsirven.eu
@@ -203,7 +204,6 @@ cpt01.dnscry.pt
 cpt02.dnscry.pt
 crypto.sx
 cryptostorm.is
-ctif.hagezi.org
 cube.neubsi.at
 cubedns.com
 cvt01.dnscry.pt
@@ -264,7 +264,6 @@ dns.abdullahabas.de
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
-dns.adnull.com
 dns.akbxr.com
 dns.albony.xyz
 dns.alidns.com
@@ -382,7 +381,6 @@ dns.dotnet.win
 dns.dremaxx.de
 dns.dyn1.de
 dns.dynx.pro
-dns.easyhns.com
 dns.easynet.dev
 dns.eddi.net
 dns.edgeburnmedia.com
@@ -754,7 +752,6 @@ doh-02.spectrum.com
 doh-2.seby.io
 doh-ca.naftalie.net
 doh-de.blahdns.com
-doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 doh-ipv6.crypto.sx
 doh-mullvad.quad9.net
 doh-primary-pool.detoxifypornblocker.com
@@ -938,7 +935,6 @@ family-filter-dns.cleanbrowsing.org
 family.adguard-dns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
-family.dns.doubleangels.com
 family.dns.dremaxx.com
 family.dns.mullvad.net
 family.dns.ningkelle.id
@@ -1004,7 +1000,6 @@ hkg01.dnscry.pt
 hkg02.dnscry.pt
 hkg03.dnscry.pt
 hkname.freecdn.one
-hnsdoh.com
 hole.elbschloss.xyz
 home-server.store
 home.wriedts.de
@@ -1121,9 +1116,7 @@ llk01.dnscry.pt
 loadlow.me
 lon01.dnscry.pt
 los02.dnscry.pt
-lukscasino-479-tr.xyz
 lukscasino-542-tr.xyz
-lukscasino-929-tr.xyz
 luxembourg.privacy-dns.pw
 mabuktogel.builders
 mabuktogel.business
@@ -1181,7 +1174,6 @@ noads.api.org.pl
 noads.imbuffering.com
 noads.joindns4.eu
 ns.00dani.me
-ns.dacom.co.kr
 ns.data.haus
 ns.lgtelecom.com
 ns.mtsoln.com
@@ -1193,7 +1185,6 @@ ns.trcnet.fi
 ns0.fdn.fr
 ns1.ceinetworks.com
 ns1.communitytelephone.net
-ns1.csc2ya.co.uk
 ns1.dnsmatrix.net
 ns1.dts.com.vn
 ns1.fdn.fr
@@ -1201,7 +1192,6 @@ ns1.flodns.net
 ns1.iranet.ir
 ns1.opennameserver.org
 ns1.recursive.dnsbycomodo.com
-ns1.smartnet.kz
 ns1.transtelecom.net
 ns10.pasionporelruido.net
 ns2.4netguides.org
@@ -1301,6 +1291,7 @@ public-dns-b.dns.sb
 public.dns.iij.jp
 public.ns.nwps.fi
 punono.duckdns.org
+puredns.org
 qdns02.nymterm.com
 qlf-doh.inria.fr
 qqmcfw.tech
@@ -1506,14 +1497,12 @@ wikimedia-dns.org
 wurzn.hagezi.org
 www.c-dns.com
 www.chungocoai.name.vn
-www.cloudflare-gateway.com
 www.inpssh.online
 www.jabber-germany.de
 www.masters-of-cloud.de
 www.maxfong.cc
 www.morbitzer.de
 www.muxyuji.ru
-www.rethinkdns.com
 www.unasw.eu
 wyx.cloud
 xbcpb668.com

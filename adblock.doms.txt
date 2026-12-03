@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796181653
+! Version: 1796268386
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -47,6 +47,7 @@
 ||adguard.abd.ong^
 ||adguard.ajinga.net^
 ||adguard.alu.dog^
+||adguard.beliefanx.cn^
 ||adguard.bitteeinbyte.de^
 ||adguard.bonis.de^
 ||adguard.bonsirven.eu^
@@ -942,7 +943,6 @@
 ||family.adguard-dns.com^
 ||family.canadianshield.cira.ca^
 ||family.cloudflare-dns.com^
-||family.dns.doubleangels.com^
 ||family.dns.dremaxx.com^
 ||family.dns.mullvad.net^
 ||family.dns.ningkelle.id^
@@ -1125,9 +1125,7 @@
 ||loadlow.me^
 ||lon01.dnscry.pt^
 ||los02.dnscry.pt^
-||lukscasino-479-tr.xyz^
 ||lukscasino-542-tr.xyz^
-||lukscasino-929-tr.xyz^
 ||luxembourg.privacy-dns.pw^
 ||mabuktogel.builders^
 ||mabuktogel.business^
@@ -1185,7 +1183,6 @@
 ||noads.imbuffering.com^
 ||noads.joindns4.eu^
 ||ns.00dani.me^
-||ns.dacom.co.kr^
 ||ns.data.haus^
 ||ns.lgtelecom.com^
 ||ns.mtsoln.com^
@@ -1197,7 +1194,6 @@
 ||ns0.fdn.fr^
 ||ns1.ceinetworks.com^
 ||ns1.communitytelephone.net^
-||ns1.csc2ya.co.uk^
 ||ns1.dnsmatrix.net^
 ||ns1.dts.com.vn^
 ||ns1.fdn.fr^
@@ -1305,6 +1301,7 @@
 ||public.dns.iij.jp^
 ||public.ns.nwps.fi^
 ||punono.duckdns.org^
+||puredns.org^
 ||qdns02.nymterm.com^
 ||qlf-doh.inria.fr^
 ||qqmcfw.tech^

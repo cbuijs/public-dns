@@ -193,7 +193,6 @@ anycast.uncensoreddns.org
 anydoh.sidnlabs.nl
 apne1.dns.terumi.club
 apple-dns.net
-apple-relay.cloudflare.com
 apple.dns.nextdns.io
 apple.nextdns.io
 applied-privacy.net
@@ -309,7 +308,6 @@ cpt01.dnscry.pt
 cpt02.dnscry.pt
 crypto.sx
 cryptostorm.is
-ctif.hagezi.org
 cube.neubsi.at
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
@@ -393,7 +391,6 @@ dns.abdullahabas.de
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
-dns.adnull.com
 dns.adrianlam.com
 dns.aeiou.pp.ua
 dns.aerro.in
@@ -548,7 +545,6 @@ dns.dutchwhite.nl
 dns.dyn1.de
 dns.dynx.pro
 dns.east.comss.one
-dns.easyhns.com
 dns.easynet.dev
 dns.eddi.net
 dns.edgeburnmedia.com
@@ -1067,7 +1063,6 @@ doh-2.seby.io
 doh-ca.naftalie.net
 doh-ch.blahdns.com
 doh-de.blahdns.com
-doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 doh-fi.blahdns.com
 doh-ipv6.crypto.sx
 doh-jp.blahdns.com
@@ -1416,7 +1411,6 @@ hkg01.dnscry.pt
 hkg02.dnscry.pt
 hkg03.dnscry.pt
 hkname.freecdn.one
-hnsdoh.com
 hole.elbschloss.xyz
 home-server.store
 home.enjoymylife.net
@@ -1637,7 +1631,6 @@ noads.joindns4.eu
 nora-is.so-gorgeo.us.kg
 nova-is.so-gorgeo.us.kg
 ns.00dani.me
-ns.dacom.co.kr
 ns.data.haus
 ns.lgtelecom.com
 ns.lov.host
@@ -1664,7 +1657,6 @@ ns1.opennameserver.org
 ns1.qquack.org
 ns1.recursive.dnsbycomodo.com
 ns1.sc-lezhi.com
-ns1.smartnet.kz
 ns1.transtelecom.net
 ns10.pasionporelruido.net
 ns2-doh.iriseden.fr
@@ -2058,7 +2050,6 @@ wikimedia-dns.org
 wurzn.hagezi.org
 www.c-dns.com
 www.chungocoai.name.vn
-www.cloudflare-gateway.com
 www.dltuykfgp.top
 www.dnsadguard.co.uk
 www.elshad-adgh-dns.ru
@@ -2070,7 +2061,6 @@ www.memorialus.eu.org
 www.morbitzer.de
 www.muxyuji.ru
 www.pukanuragan.ru
-www.rethinkdns.com
 www.unasw.eu
 www.zburger.top
 wyx.cloud
