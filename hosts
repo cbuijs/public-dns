@@ -203,6 +203,7 @@
 45.79.102.67 dns.startupstack.tech
 45.79.104.153 dns.falkenthal.org
 45.79.156.126 adg.jnorton.us
+45.79.163.52 xyz01-srv.unrulycitizen.com
 45.79.208.98 performance.gosami.xyz
 45.79.248.146 dns.13evl.com
 45.82.120.61 fra01.dnscry.pt
@@ -827,6 +828,7 @@
 128.140.45.83 dns.daw.dev
 128.140.89.73 dns.nick-slowinski.de
 128.140.110.120 dns.gutwe.in
+128.187.106.167 imaal.byu.edu
 128.210.6.106 doh.ersei.net
 128.242.11.93 dns.flwagners.com
 128.254.206.25 dns.practicallyunhackable.com
@@ -894,6 +896,8 @@
 139.162.80.84 dns.nodoa.me
 139.199.163.65 dns.b612.me
 140.36.3.131 tienpham.id.vn
+140.82.41.243 xyz01-srv.unrulycitizen.com
+140.82.121.3 github.com
 140.83.53.18 d.toairs.com
 140.83.63.108 ag.apollohct.com
 140.91.11.14 dns.us-ashburn-1.oraclecloud.com
@@ -1286,10 +1290,10 @@
 185.194.53.22 tll01.dnscry.pt
 185.194.94.71 dns.circl.lu
 185.195.69.126 dns.l337.site
-185.199.108.153 captnemo.in openbld.net
-185.199.109.153 captnemo.in openbld.net
-185.199.110.153 captnemo.in openbld.net
-185.199.111.153 captnemo.in openbld.net
+185.199.108.153 captnemo.in dyne.org openbld.net
+185.199.109.153 captnemo.in dyne.org openbld.net
+185.199.110.153 captnemo.in dyne.org openbld.net
+185.199.111.153 captnemo.in dyne.org openbld.net
 185.207.125.100 omr01.dnscry.pt
 185.222.153.70 n5.lsasss.com
 185.222.222.222 dns.sb doh.sb dot.sb public-dns-a.dns.sb

@@ -109,6 +109,7 @@ cpt01.dnscry.pt
 cpt02.dnscry.pt
 crypto.sx
 cryptostorm.is
+ctif.hagezi.org
 cvt01.dnscry.pt
 d.adguard-dns.com
 dac01.dnscry.pt
@@ -177,6 +178,7 @@ dns.controld.com
 dns.crystalyx.net
 dns.csaonline.de
 dns.csswg.org
+dns.d94.xyz
 dns.daemon.za.net
 dns.deadsec.net
 dns.decloudus.com
@@ -252,6 +254,7 @@ dns.rubyfish.cn
 dns.sb
 dns.sellan.fr
 dns.shecan.ir
+dns.silentlybren.com
 dns.sindominio.net
 dns.skrep.in
 dns.slinkyman.net
@@ -319,6 +322,7 @@ doh-01.spectrum.com
 doh-02.spectrum.com
 doh-2.seby.io
 doh-de.blahdns.com
+doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 doh-ipv6.crypto.sx
 doh-mullvad.quad9.net
 doh-pure.onedns.net
@@ -428,6 +432,7 @@ dub01.dnscry.pt
 dus01.dnscry.pt
 dus02.dnscry.pt
 dus03.dnscry.pt
+dyne.org
 ea-dns.rubyfish.cn
 echoe1yidzu4ioo5.myfritz.net
 edgeuno-bsb-1.edge.nextdns.io
@@ -481,6 +486,7 @@ gb-lon-w-p-2.nashkan.net
 gdn01.dnscry.pt
 geg01.dnscry.pt
 getdnsapi.net
+github.com
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 grr01.dnscry.pt
@@ -511,6 +517,7 @@ ie01.dns4me.net
 iev02.dnscry.pt
 ihctw.synology.me
 iij.jp
+imaal.byu.edu
 in-blr.doh.sb
 ind01.dnscry.pt
 ines.zfn.uni-bremen.de
@@ -627,6 +634,7 @@ ns1.fdn.fr
 ns1.iranet.ir
 ns1.opennameserver.org
 ns1.recursive.dnsbycomodo.com
+ns1.smartnet.kz
 ns1.transtelecom.net
 ns2.execulink.com
 ns2.iranet.ir
@@ -831,7 +839,9 @@ wdns.233py.com
 wikimedia-dns.org
 wurzn.hagezi.org
 www.c-dns.com
+www.cloudflare-gateway.com
 www.muxyuji.ru
+www.rethinkdns.com
 yhz01.dnscry.pt
 ymq01.dnscry.pt
 yul01.dnscry.pt

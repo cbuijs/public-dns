@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796268386
+! Version: 1796354446
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -920,6 +920,7 @@
 ||dus01.dnscry.pt^
 ||dus02.dnscry.pt^
 ||dus03.dnscry.pt^
+||dyne.org^
 ||ea-dns.rubyfish.cn^
 ||easyhandshake.com^
 ||echoe1yidzu4ioo5.myfritz.net^
@@ -984,6 +985,7 @@
 ||gdn01.dnscry.pt^
 ||geg01.dnscry.pt^
 ||getdnsapi.net^
+||github.com^
 ||google-public-dns-a.google.com^
 ||google-public-dns-b.google.com^
 ||goose.buckyfan.net^
@@ -1028,6 +1030,7 @@
 ||ihctw.synology.me^
 ||iij.jp^
 ||ikarosalpha.xyz^
+||imaal.byu.edu^
 ||in-blr.doh.sb^
 ||ind01.dnscry.pt^
 ||ines.zfn.uni-bremen.de^
@@ -1520,6 +1523,7 @@
 ||xbcpb668.com^
 ||xenergy.cc^
 ||xholgm.top^
+||xyz01-srv.unrulycitizen.com^
 ||yhz01.dnscry.pt^
 ||ymq01.dnscry.pt^
 ||your-dns.run^
