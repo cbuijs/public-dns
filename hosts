@@ -118,6 +118,7 @@
 35.181.232.169 httpdns-push.heytapmobile.com
 35.192.98.208 iow-dns.bitdefender.net
 35.204.155.255 dns.bitdefender.net
+35.206.240.111 doh.best
 35.212.141.74 ns3.wuyouss.com
 35.212.190.110 ns2.wuyouss.com
 35.227.226.142 doh.safesurfer.io
@@ -533,6 +534,7 @@
 89.116.247.119 dns.mikeliu.org
 89.117.2.17 par01.dnscry.pt
 89.168.39.103 dns.chenu.ch
+89.168.100.146 dns.conversoempire.tech
 89.208.251.213 tj.jamesxue.xyz
 89.233.43.71 unicast.censurfridns.dk unicast.uncensoreddns.org
 90.46.206.248 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
@@ -745,6 +747,7 @@
 104.21.89.92 puredns.org
 104.21.91.14 doh.tiarap.org
 104.21.93.221 adguard.twotigers.xyz
+104.21.95.39 doh.haus
 104.21.95.188 dns.nako.kr
 104.21.95.199 adguard-dns.com
 104.21.96.62 dns.blaumer.dev
@@ -1131,6 +1134,7 @@
 172.67.140.94 crypto.sx doh-ipv6.crypto.sx doh.crypto.sx odoh.crypto.sx
 172.67.140.171 doh.disconnect.app
 172.67.140.175 dns.xlion.tw
+172.67.142.196 doh.haus
 172.67.143.173 mabuktogel.solutions
 172.67.145.24 armorrush.eu.org
 172.67.147.178 adguard-dns.com
@@ -1381,7 +1385,6 @@
 194.180.189.33 dnsdoh.art
 194.191.24.42 dns.jucker.engineering
 194.225.152.10 ns1.iranet.ir
-194.225.152.12 ns2.iranet.ir
 194.242.2.2 dns.mullvad.net doh.mullvad.net
 194.242.2.3 adblock.dns.mullvad.net adblock.doh.mullvad.net
 194.242.2.4 base.dns.mullvad.net
@@ -1473,7 +1476,6 @@
 212.18.3.5 dns.mnet-online.de
 212.60.61.246 doh.quickline.ch dot.quickline.ch
 212.60.63.246 doh.quickline.ch dot.quickline.ch
-212.73.140.66 ns.neterra.net
 212.132.117.52 dns.peb-schmidt.de
 212.185.200.25 dns1.conne.net
 212.227.88.232 dns.fehlsprache.de
