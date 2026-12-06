@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796440846
+! Version: 1796527237
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -306,6 +306,7 @@
 ||dns.belnet.be^
 ||dns.bermeitinger.eu^
 ||dns.beta.gandi.net^
+||dns.bezmezhau.com^
 ||dns.bitdefender.net^
 ||dns.bitgeek.in^
 ||dns.bitservices.io^
@@ -352,6 +353,7 @@
 ||dns.containerpi.com^
 ||dns.controld.com^
 ||dns.conversoempire.tech^
+||dns.cooldns.one^
 ||dns.cryptomize.com^
 ||dns.crystalyx.net^
 ||dns.csa-rz.de^
@@ -655,6 +657,7 @@
 ||dns.technostriker.com^
 ||dns.telekom.de^
 ||dns.tesem.dog^
+||dns.theazizi.ir^
 ||dns.thebuckners.org^
 ||dns.therifleman.name^
 ||dns.tipsy.coffee^
@@ -1190,7 +1193,6 @@
 ||noads.joindns4.eu^
 ||ns.00dani.me^
 ||ns.data.haus^
-||ns.lgtelecom.com^
 ||ns.mtsoln.com^
 ||ns.net.kg^
 ||ns.nwps.fi^
@@ -1199,7 +1201,6 @@
 ||ns0.fdn.fr^
 ||ns1.ceinetworks.com^
 ||ns1.communitytelephone.net^
-||ns1.dnsmatrix.net^
 ||ns1.dts.com.vn^
 ||ns1.fdn.fr^
 ||ns1.flodns.net^
@@ -1212,6 +1213,7 @@
 ||ns2.4netguides.org^
 ||ns2.execulink.com^
 ||ns2.flodns.net^
+||ns2.iranet.ir^
 ||ns2.novatel.bg^
 ||ns2.opennameserver.org^
 ||ns2.probe-networks.de^
@@ -1480,6 +1482,7 @@
 ||us-saj-w-p-1.nashkan.net^
 ||us-sj.foxyfy.net^
 ||us-sjc.doh.sb^
+||us.dns.cooldns.one^
 ||us.doh.cloudveil.org^
 ||us01.dns4me.net^
 ||us02.dns4me.net^

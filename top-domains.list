@@ -143,7 +143,6 @@ dns.aa.net.uk
 dns.adguard-dns.com
 dns.adguard.com
 dns.alidns.com
-dns.alvosec.com
 dns.anon.no
 dns.api.globus.org
 dns.api.integration.globuscs.info
@@ -159,6 +158,7 @@ dns.b612.me
 dns.bebasid.com
 dns.belnet.be
 dns.beta.gandi.net
+dns.bezmezhau.com
 dns.bitdefender.net
 dns.blokada.org
 dns.brahma.world
@@ -178,7 +178,6 @@ dns.controld.com
 dns.crystalyx.net
 dns.csaonline.de
 dns.csswg.org
-dns.d94.xyz
 dns.daemon.za.net
 dns.deadsec.net
 dns.decloudus.com
@@ -223,7 +222,6 @@ dns.kescher.at
 dns.koala.us.to
 dns.korzhyk.pp.ua
 dns.lepilleur.com
-dns.lermer.nl
 dns.levonet.sk
 dns.lgprk.com
 dns.lobbygod.com
@@ -236,11 +234,9 @@ dns.murgi.de
 dns.neilzone.co.uk
 dns.nextdns.io
 dns.nick-slowinski.de
-dns.ningkelle.id
 dns.njal.la
 dns.novali.date
 dns.novg.net
-dns.ofdoom.net
 dns.oliviertv.co.za
 dns.omada.cafe
 dns.opendns.com
@@ -256,7 +252,6 @@ dns.rubyfish.cn
 dns.sb
 dns.sellan.fr
 dns.shecan.ir
-dns.silentlybren.com
 dns.sindominio.net
 dns.skrep.in
 dns.slinkyman.net
@@ -454,7 +449,6 @@ family.adguard-dns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
 family.dns.mullvad.net
-family.dns.ningkelle.id
 family.dns.yandex.ru
 family.dot.dns.yandex.net
 family.freedns.controld.com
@@ -631,7 +625,6 @@ ns.data.haus
 ns.mtsoln.com
 ns.nwps.fi
 ns0.fdn.fr
-ns1.dnsmatrix.net
 ns1.fdn.fr
 ns1.iranet.ir
 ns1.opennameserver.org
@@ -639,6 +632,7 @@ ns1.recursive.dnsbycomodo.com
 ns1.smartnet.kz
 ns1.transtelecom.net
 ns2.execulink.com
+ns2.iranet.ir
 ns2.novatel.bg
 ns2.opennameserver.org
 ns2.probe-networks.de

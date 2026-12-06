@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP AdGuard List
-! Version: 1796440846
+! Version: 1796527237
 !
 ! NOTE: This relies on the "$network" modifier of AdGuard!
 ! CAUTION: Does NOT work with AdGuardHome!
@@ -192,8 +192,10 @@
 43.129.139.7$network
 43.129.183.116$network
 43.154.154.162$network
+43.156.246.103$network
 43.161.224.5$network
 43.161.254.162$network
+43.166.165.248$network
 43.169.13.124$network
 43.169.14.124$network
 43.174.246.33$network
@@ -811,6 +813,7 @@
 104.21.65.52$network
 104.21.65.60$network
 104.21.66.214$network
+104.21.68.250$network
 104.21.70.99$network
 104.21.72.40$network
 104.21.72.238$network
@@ -992,7 +995,6 @@
 139.59.219.245$network
 139.99.44.3$network
 139.129.137.137$network
-139.162.25.221$network
 139.162.80.84$network
 139.199.163.65$network
 140.36.3.131$network
@@ -1018,6 +1020,7 @@
 142.132.230.65$network
 142.147.91.99$network
 143.20.12.32$network
+143.20.64.55$network
 143.47.51.218$network
 143.47.228.93$network
 143.198.172.202$network
@@ -1194,7 +1197,6 @@
 163.172.180.125$network
 164.70.114.51$network
 164.90.207.7$network
-164.124.101.2$network
 164.132.7.242$network
 165.1.79.112$network
 165.99.131.95$network
@@ -1288,6 +1290,7 @@
 172.67.193.126$network
 172.67.198.92$network
 172.67.198.185$network
+172.67.200.134$network
 172.67.201.106$network
 172.67.202.50$network
 172.67.202.105$network
@@ -1541,6 +1544,7 @@
 194.180.189.33$network
 194.191.24.42$network
 194.225.152.10$network
+194.225.152.12$network
 194.242.2.2$network
 194.242.2.3$network
 194.242.2.4$network

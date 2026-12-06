@@ -162,8 +162,10 @@
 43.129.139.7 dns.weixin.qq.com.cn
 43.129.183.116 dns.mbrjun.cn
 43.154.154.162 dns.flymc.cc
+43.156.246.103 dns.cooldns.one
 43.161.224.5 blog.kimiblock.top
 43.161.254.162 blog.kimiblock.top
+43.166.165.248 us.dns.cooldns.one
 43.169.13.124 dns.233py.com doh.233py.com edns.233py.com i.233py.com ndns.233py.com sdns.233py.com wdns.233py.com
 43.169.14.124 dns.233py.com doh.233py.com edns.233py.com i.233py.com ndns.233py.com sdns.233py.com wdns.233py.com
 43.174.246.33 doh.totoro.pub
@@ -731,6 +733,7 @@
 104.21.63.217 regiopolis.cloud
 104.21.65.52 doh.disconnect.app
 104.21.66.214 doh.serverhost.no
+104.21.68.250 dns.theazizi.ir
 104.21.70.99 takhtakh.domyah.net
 104.21.72.40 dns.cryptomize.com
 104.21.72.238 mabuktogel.cards
@@ -895,7 +898,6 @@
 139.59.48.222 doh.captnemo.in
 139.59.219.245 sg-dns1.bancuh.com
 139.99.44.3 adblock.krctech.dev
-139.162.25.221 ns1.dnsmatrix.net
 139.162.80.84 dns.nodoa.me
 139.199.163.65 dns.b612.me
 140.36.3.131 tienpham.id.vn
@@ -921,6 +923,7 @@
 142.132.230.65 dns.alvosec.com
 142.147.91.99 us-sjc.doh.sb
 143.20.12.32 lis01.dnscry.pt
+143.20.64.55 dns.bezmezhau.com
 143.47.51.218 dnsvps.familiamv.net
 143.47.228.93 doh.cornes.me
 143.198.172.202 goose.buckyfan.net
@@ -1075,7 +1078,6 @@
 163.172.131.116 stratus.bugz.fr
 164.70.114.51 dns.ekinao.com
 164.90.207.7 adblockersite.com
-164.124.101.2 ns.lgtelecom.com
 164.132.7.242 dns.christerwaren.fi
 165.1.79.112 hitian.me
 165.99.131.95 sgn01.dnscry.pt
@@ -1167,6 +1169,7 @@
 172.67.193.126 doh.ccb-net.it
 172.67.198.92 dns.xuming.studio
 172.67.198.185 dns.unerror.network
+172.67.200.134 dns.theazizi.ir
 172.67.201.106 mabuktogel.properties
 172.67.202.50 netcup.mismat.ch
 172.67.202.105 dns.superstefan.win
@@ -1385,6 +1388,7 @@
 194.180.189.33 dnsdoh.art
 194.191.24.42 dns.jucker.engineering
 194.225.152.10 ns1.iranet.ir
+194.225.152.12 ns2.iranet.ir
 194.242.2.2 dns.mullvad.net doh.mullvad.net
 194.242.2.3 adblock.dns.mullvad.net adblock.doh.mullvad.net
 194.242.2.4 base.dns.mullvad.net
