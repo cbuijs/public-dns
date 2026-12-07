@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796527237
+! Version: 1796614185
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -178,6 +178,7 @@
 ||ca01.dns4me.net^
 ||ca02.dns4me.net^
 ||callies-online.site^
+||canary.mask.apple-dns.net^
 ||captnemo.in^
 ||catchen121299.top^
 ||catdns.org^
@@ -210,7 +211,6 @@
 ||cryptostorm.is^
 ||ctif.hagezi.org^
 ||cube.neubsi.at^
-||cubedns.com^
 ||cvt01.dnscry.pt^
 ||cynntex.fun^
 ||d.adguard-dns.com^
@@ -253,7 +253,6 @@
 ||dns-unfiltered.adguard.com^
 ||dns.0ooo.icu^
 ||dns.13evl.com^
-||dns.18bit.cn^
 ||dns.23-4.cn^
 ||dns.233py.com^
 ||dns.354688.xyz^
@@ -361,7 +360,6 @@
 ||dns.csswg.org^
 ||dns.cybertonic.tech^
 ||dns.cynthialabs.net^
-||dns.d365.in^
 ||dns.d4d.moe^
 ||dns.d94.xyz^
 ||dns.daarrk.tech^
@@ -401,6 +399,7 @@
 ||dns.eliv.kr^
 ||dns.engineer.web.id^
 ||dns.envs.net^
+||dns.enzonix.com^
 ||dns.eu-frankfurt-1.oraclecloud.com^
 ||dns.expert^
 ||dns.extrawdw.net^
@@ -585,7 +584,6 @@
 ||dns.pnh.my.id^
 ||dns.porteii.com^
 ||dns.practicallyunhackable.com^
-||dns.propheci.xyz^
 ||dns.psociety.de^
 ||dns.pub^
 ||dns.pumpkinvrar.com^
@@ -716,7 +714,6 @@
 ||dns1.ryan-palmer.com^
 ||dns1.server.my.id^
 ||dns1.techniverse.net^
-||dns1.van.radiant.net^
 ||dns10.quad9.net^
 ||dns11.quad9.net^
 ||dns12.quad9.net^
@@ -805,6 +802,8 @@
 ||doh.defaultroutes.de^
 ||doh.denypradana.com^
 ||doh.disconnect.app^
+||doh.dns.apple.com^
+||doh.dns.apple.com.v.aaplimg.com^
 ||doh.dns4all.eu^
 ||doh.dnscrypt.uk^
 ||doh.dnswarden.com^
@@ -959,6 +958,7 @@
 ||family.mydns.network^
 ||family.rabbitdns.org^
 ||familyshield.opendns.com^
+||farewellkou.click^
 ||fdns1.dismail.de^
 ||fdns2.dismail.de^
 ||fet02.dnscry.pt^
@@ -1015,7 +1015,6 @@
 ||hkg01.dnscry.pt^
 ||hkg02.dnscry.pt^
 ||hkg03.dnscry.pt^
-||hkname.freecdn.one^
 ||hnsdoh.com^
 ||hole.elbschloss.xyz^
 ||home-server.store^
@@ -1107,6 +1106,7 @@
 ||kilabit.info^
 ||kiri.nonexiste.net^
 ||kiv01.dnscry.pt^
+||ko-18948-tr.xyz^
 ||kr-sel.doh.sb^
 ||kr1.ooroot.com^
 ||kr2.ooroot.com^
@@ -1153,6 +1153,12 @@
 ||mailer.amlegion.org^
 ||man01.dnscry.pt^
 ||maqgie.xyz^
+||mask-api.fe2.apple-dns.net^
+||mask-api.icloud.com^
+||mask-canary.icloud.com^
+||mask-h2.icloud.com^
+||mask.apple-dns.net^
+||mask.icloud.com^
 ||masters-of-cloud.de^
 ||max.rethinkdns.com^
 ||maxfong.cc^
@@ -1162,7 +1168,6 @@
 ||mel01.dnscry.pt^
 ||mia01.dnscry.pt^
 ||mickedi.isgood.host^
-||mikezhang.xyz^
 ||mil01.dnscry.pt^
 ||moamao.shop^
 ||moe01.dnscry.pt^
@@ -1193,6 +1198,7 @@
 ||noads.joindns4.eu^
 ||ns.00dani.me^
 ||ns.data.haus^
+||ns.lgtelecom.com^
 ||ns.mtsoln.com^
 ||ns.net.kg^
 ||ns.nwps.fi^
@@ -1214,11 +1220,9 @@
 ||ns2.execulink.com^
 ||ns2.flodns.net^
 ||ns2.iranet.ir^
-||ns2.novatel.bg^
 ||ns2.opennameserver.org^
 ||ns2.probe-networks.de^
 ||ns2.recursive.dnsbycomodo.com^
-||ns2.wtinet.net^
 ||ns2.wuyouss.com^
 ||ns3.bit-trail.nl^
 ||ns3.com^
@@ -1266,7 +1270,6 @@
 ||par01.dnscry.pt^
 ||paradise-human.shop^
 ||paranoia.mydns.network^
-||pashagame456.com^
 ||pates.services.sfr.fr.casepp.sfr.fr^
 ||paulo.nom.za^
 ||pdns.faelix.net^
