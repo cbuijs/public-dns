@@ -1086,6 +1086,8 @@
 162.159.61.8 dns.cloudflare.com
 162.159.62.1 odoh.cloudflare-dns.com
 162.159.62.2 dooh.cloudflare-dns.com
+162.159.194.66 apple-relay.cloudflare.com
+162.159.196.66 apple-relay.cloudflare.com
 162.220.221.25 anexia-lax-1.edge.nextdns.io ipv4-anexia-lax-1.edge.nextdns.io
 162.220.223.23 anexia-ewr-1.edge.nextdns.io ipv4-anexia-ewr-1.edge.nextdns.io
 162.221.218.241 dns.zemows.industries
@@ -1133,6 +1135,8 @@
 172.64.41.8 dns.cloudflare.com
 172.64.42.1 odoh.cloudflare-dns.com
 172.64.42.2 dooh.cloudflare-dns.com
+172.64.68.66 apple-relay.cloudflare.com
+172.64.69.66 apple-relay.cloudflare.com
 172.65.132.254 paranoia.mydns.network
 172.65.133.172 family.mydns.network
 172.65.135.187 adblock.mydns.network

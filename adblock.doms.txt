@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796614185
+! Version: 1796700036
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -130,6 +130,7 @@
 ||anycast.censurfridns.dk^
 ||anycast.dns.nextdns.io^
 ||anycast.uncensoreddns.org^
+||apple-relay.cloudflare.com^
 ||apple.dns.nextdns.io^
 ||apple.nextdns.io^
 ||applied-privacy.net^
