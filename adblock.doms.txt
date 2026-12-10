@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1796786442
+! Version: 1796872851
 !
 ||0ms.dev^
 ||1.dns.noridev.moe^
@@ -458,6 +458,7 @@
 ||dns.hotta.page^
 ||dns.huizegunsing.nl^
 ||dns.hujiayucc.cn^
+||dns.iakovf1.com^
 ||dns.iamanuragh.in^
 ||dns.iamninja.ru^
 ||dns.ihaveacloud.com^
@@ -532,6 +533,7 @@
 ||dns.mikrotikrumahan.my.id^
 ||dns.mipauns.com^
 ||dns.mnet-online.de^
+||dns.moklav.co.jp^
 ||dns.molinero.dev^
 ||dns.momou.ch^
 ||dns.moog.sh^
@@ -685,7 +687,6 @@
 ||dns.warma.me^
 ||dns.warpnine.de^
 ||dns.watch^
-||dns.wdc1.speakeasy.net^
 ||dns.weixin.qq.com.cn^
 ||dns.wibenson.cloud^
 ||dns.xiumu.org^
@@ -728,7 +729,6 @@
 ||dns2.nextdns.io^
 ||dns2.nordvpn.com^
 ||dns2.saferbfc.org^
-||dns2.van.radiant.net^
 ||dns3.bluewin.ch^
 ||dns4.bluewin.ch^
 ||dns4me.net^

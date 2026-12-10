@@ -179,7 +179,6 @@ dns.crystalyx.net
 dns.csaonline.de
 dns.csswg.org
 dns.cybertonic.tech
-dns.d94.xyz
 dns.daemon.za.net
 dns.david888.com
 dns.deadsec.net
@@ -194,6 +193,7 @@ dns.dnshome.de
 dns.dnswarden.com
 dns.dremaxx.de
 dns.dyn1.de
+dns.elemental.software
 dns.eliv.kr
 dns.envs.net
 dns.eu-frankfurt-1.oraclecloud.com
@@ -277,7 +277,6 @@ dns.umbrella.com
 dns.us-ashburn-1.oraclecloud.com
 dns.us-phoenix-1.oraclecloud.com
 dns.watch
-dns.wdc1.speakeasy.net
 dns.weixin.qq.com.cn
 dns.yandex.ru
 dns.yunzheng.space
@@ -299,7 +298,6 @@ dns2.in-berlin.de
 dns2.nemox.net
 dns2.nextdns.io
 dns2.nordvpn.com
-dns2.van.radiant.net
 dns3.bluewin.ch
 dns4.bluewin.ch
 dns4me.net
@@ -452,6 +450,7 @@ family-filter-dns.cleanbrowsing.org
 family.adguard-dns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
+family.dns.dremaxx.com
 family.dns.mullvad.net
 family.dns.yandex.ru
 family.dot.dns.yandex.net
@@ -662,6 +661,7 @@ ogd01.dnscry.pt
 oisd.dns.bebasid.com
 omr01.dnscry.pt
 one.one.one.one
+open.dns.dremaxx.com
 openbld.net
 opencdn.jomodns.com
 opennic1.eth-services.de

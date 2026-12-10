@@ -395,7 +395,6 @@
 66.33.60.34 arashi.net.eu.org
 66.33.60.194 arashi.net.eu.org
 66.55.159.186 dnswebvsn.com
-66.92.159.2 dns.wdc1.speakeasy.net
 66.135.25.157 ipv4-vultr-ewr-1.edge.nextdns.io vultr-ewr-1.edge.nextdns.io
 66.175.223.143 dns.stirringphoto.com
 66.187.4.39 las01.dnscry.pt
@@ -918,6 +917,7 @@
 139.162.80.84 dns.nodoa.me
 139.199.163.65 dns.b612.me
 140.36.3.131 tienpham.id.vn
+140.82.4.183 dns.iakovf1.com
 140.82.41.243 xyz01-srv.unrulycitizen.com
 140.82.121.3 github.com
 140.83.53.18 d.toairs.com
@@ -952,6 +952,7 @@
 144.24.180.116 dns2.klcd.eu
 144.76.135.223 doh.wewitro.net
 144.76.199.177 dns.comff.net
+144.79.161.88 dns.moklav.co.jp
 144.217.242.233 doh-ca.naftalie.net
 145.239.87.80 dns.simplylinux.ch
 146.19.0.66 au-syd.doh.sb
@@ -1524,7 +1525,6 @@
 213.226.127.98 dns.lgprk.com
 213.227.173.235 anexia-mnz-1.edge.nextdns.io ipv4-anexia-mnz-1.edge.nextdns.io
 213.239.221.173 doh.niyawe.de
-216.21.129.22 dns2.van.radiant.net
 216.27.175.2 dns.atl1.speakeasy.net
 216.73.159.26 zal01.dnscry.pt
 216.108.234.48 dns.marasov.id
