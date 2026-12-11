@@ -13,7 +13,6 @@ adblock.mydns.network
 adfree.usableprivacy.net
 adfreedns.top
 adguard-dns.com
-adguard.aa4.co.uk
 adguard.bitteeinbyte.de
 adguard.depieri.net
 adguard.ihatemy.live
@@ -138,12 +137,15 @@ dns-nosec.quad9.net
 dns-secondary.cloudnx.cloud
 dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
+dns.18bit.cn
 dns.23-4.cn
 dns.233py.com
 dns.aa.net.uk
 dns.adguard-dns.com
 dns.adguard.com
+dns.alekberg.net
 dns.alidns.com
+dns.alvosec.com
 dns.anon.no
 dns.api.globus.org
 dns.api.integration.globuscs.info
@@ -168,7 +170,6 @@ dns.caspervk.net
 dns.cctld.kg
 dns.cert.ee
 dns.chadeyron.fr
-dns.chunghwamc.com
 dns.circl.lu
 dns.cloudflare.com
 dns.cmrg.net
@@ -193,7 +194,6 @@ dns.dnshome.de
 dns.dnswarden.com
 dns.dremaxx.de
 dns.dyn1.de
-dns.elemental.software
 dns.eliv.kr
 dns.envs.net
 dns.eu-frankfurt-1.oraclecloud.com
@@ -630,6 +630,7 @@ nl.dns.privex.io
 noads.joindns4.eu
 ns.00dani.me
 ns.data.haus
+ns.lgdacom.net
 ns.mtsoln.com
 ns.nwps.fi
 ns0.fdn.fr
