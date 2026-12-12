@@ -367,6 +367,7 @@ dns-public.ibakerserver.pt
 dns-secondary.cloudnx.cloud
 dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
+dns-weblock.wevpn.com
 dns.0ooo.icu
 dns.0rz.ing
 dns.0x55.net
@@ -1183,6 +1184,7 @@ doh.mmmalia.com
 doh.morizt.id
 doh.mullvad.net
 doh.nala.ru
+doh.neowutran.ovh
 doh.netweaver.uk
 doh.nic.lv
 doh.niyawe.de
@@ -1305,7 +1307,6 @@ dukun.de
 dus01.dnscry.pt
 dus02.dnscry.pt
 dus03.dnscry.pt
-dyne.org
 ea-dns.rubyfish.cn
 easyhandshake.com
 echoe1yidzu4ioo5.myfritz.net
@@ -1389,7 +1390,6 @@ geg01.dnscry.pt
 geshido.vpn.geshido.ru
 getdnsapi.net
 gibblets.top
-github.com
 glacius.top
 google-public-dns-a.google.com
 google-public-dns-b.google.com
@@ -1449,7 +1449,6 @@ iev02.dnscry.pt
 ihctw.synology.me
 iij.jp
 ikarosalpha.xyz
-imaal.byu.edu
 imperio.top
 in-blr.doh.sb
 ind01.dnscry.pt
@@ -1667,7 +1666,6 @@ ns1.opennameserver.org
 ns1.qquack.org
 ns1.recursive.dnsbycomodo.com
 ns1.sc-lezhi.com
-ns1.smartnet.kz
 ns1.transtelecom.net
 ns10.pasionporelruido.net
 ns2-doh.iriseden.fr

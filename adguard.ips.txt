@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP AdGuard List
-! Version: 1796959663
+! Version: 1797045646
 !
 ! NOTE: This relies on the "$network" modifier of AdGuard!
 ! CAUTION: Does NOT work with AdGuardHome!
@@ -496,7 +496,6 @@
 79.124.7.43$network
 79.124.7.81$network
 79.124.77.3$network
-79.142.50.30$network
 79.143.240.5$network
 79.143.240.6$network
 79.143.240.7$network
@@ -947,7 +946,6 @@
 128.140.45.83$network
 128.140.89.73$network
 128.140.110.120$network
-128.187.106.167$network
 128.210.6.106$network
 128.242.11.93$network
 128.254.206.25$network
@@ -1023,7 +1021,6 @@
 140.36.3.131$network
 140.82.4.183$network
 140.82.41.243$network
-140.82.121.3$network
 140.83.53.18$network
 140.83.63.108$network
 140.91.11.14$network
