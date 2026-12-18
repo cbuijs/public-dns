@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP AdGuard List
-! Version: 1797477654
+! Version: 1797564078
 !
 ! NOTE: This relies on the "$network" modifier of AdGuard!
 ! CAUTION: Does NOT work with AdGuardHome!
@@ -45,6 +45,7 @@
 3.213.82.6$network
 3.213.253.185$network
 3.221.198.245$network
+4.79.132.219$network
 4.150.168.57$network
 5.1.66.255$network
 5.2.72.7$network
@@ -357,6 +358,7 @@
 45.113.232.137$network
 45.123.188.129$network
 45.125.0.26$network
+45.125.211.11$network
 45.127.34.167$network
 45.129.9.143$network
 45.131.64.204$network
@@ -388,6 +390,7 @@
 45.154.109.53$network
 45.155.37.165$network
 45.155.55.111$network
+45.159.74.1$network
 45.172.105.23$network
 45.192.12.54$network
 45.221.114.213$network
@@ -569,9 +572,13 @@
 63.32.212.172$network
 63.133.223.138$network
 64.23.186.255$network
+64.29.149.113$network
 64.31.3.229$network
 64.78.200.1$network
 64.78.201.1$network
+64.81.45.2$network
+64.81.127.2$network
+64.81.159.2$network
 64.110.86.188$network
 64.110.97.18$network
 64.110.98.11$network
@@ -590,6 +597,9 @@
 66.33.60.129$network
 66.33.60.130$network
 66.55.159.186$network
+66.92.159.2$network
+66.93.87.2$network
+66.109.229.4$network
 66.135.25.157$network
 66.175.223.143$network
 66.175.234.76$network
@@ -796,8 +806,6 @@
 89.32.32.32$network
 89.34.227.204$network
 89.36.162.76$network
-89.38.58.131$network
-89.38.58.244$network
 89.43.174.10$network
 89.45.227.53$network
 89.57.45.206$network
@@ -871,6 +879,7 @@
 92.118.188.53$network
 92.145.97.78$network
 92.205.21.178$network
+92.222.117.114$network
 92.223.102.13$network
 92.238.71.184$network
 92.243.18.84$network
@@ -922,6 +931,7 @@
 95.111.236.127$network
 95.131.202.105$network
 95.143.196.16$network
+95.158.129.2$network
 95.179.134.211$network
 95.179.152.253$network
 95.179.161.138$network
@@ -1923,6 +1933,7 @@
 185.71.138.138$network
 185.75.241.153$network
 185.75.243.80$network
+185.91.202.15$network
 185.93.221.167$network
 185.95.218.42$network
 185.95.218.43$network
@@ -2127,6 +2138,7 @@
 195.123.212.200$network
 195.123.245.19$network
 195.186.1.110$network
+195.186.1.111$network
 195.186.4.110$network
 195.186.4.111$network
 195.201.21.251$network
@@ -2152,6 +2164,7 @@
 199.58.83.33$network
 199.119.65.94$network
 199.119.137.74$network
+199.166.6.5$network
 200.1.123.46$network
 200.25.16.72$network
 200.25.36.70$network
@@ -2211,6 +2224,7 @@
 208.67.222.222$network
 208.89.60.14$network
 208.91.197.46$network
+208.93.159.30$network
 208.110.73.75$network
 209.38.63.194$network
 209.58.147.36$network
@@ -2224,8 +2238,11 @@
 209.250.246.198$network
 210.56.49.108$network
 210.165.151.83$network
+210.220.16.6$network
 211.72.225.246$network
 211.75.183.242$network
+211.115.194.1$network
+211.115.194.2$network
 211.115.194.3$network
 211.115.194.4$network
 211.115.194.5$network
@@ -2238,6 +2255,7 @@
 212.60.61.246$network
 212.60.63.246$network
 212.64.201.171$network
+212.73.140.66$network
 212.80.218.72$network
 212.91.248.136$network
 212.132.117.52$network
@@ -2247,6 +2265,7 @@
 212.227.88.232$network
 212.227.205.78$network
 212.227.224.135$network
+212.230.255.1$network
 213.32.25.25$network
 213.46.228.181$network
 213.46.228.196$network
@@ -2269,6 +2288,7 @@
 213.254.182.13$network
 216.27.175.2$network
 216.40.85.182$network
+216.47.224.66$network
 216.73.156.52$network
 216.73.159.26$network
 216.108.234.48$network
@@ -2277,7 +2297,10 @@
 216.135.0.10$network
 216.150.1.129$network
 216.150.16.129$network
+216.165.129.157$network
 216.169.160.2$network
+216.169.160.23$network
+216.170.153.146$network
 216.189.147.50$network
 216.209.3.203$network
 216.234.140.202$network

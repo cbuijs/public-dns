@@ -35,6 +35,7 @@
 3.213.82.6 dns.api.test.globuscs.info
 3.213.253.185 dns8.org
 3.221.198.245 dns.api.globus.org
+4.79.132.219 ns1.sotelips.net
 4.150.168.57 dns.safesurfer.co.nz
 5.2.72.7 dns.skrep.eu
 5.2.75.75 doh.nl.ahadns.net dot.nl.ahadns.net
@@ -325,6 +326,7 @@
 45.113.232.137 dns.alwynstudio.com.au
 45.123.188.129 hkg03.dnscry.pt
 45.125.0.26 hk-hkg.doh.sb
+45.125.211.11 ns2.mobifoneglobal.vn
 45.127.34.167 sndkcuf2.lekun.me
 45.129.9.143 dns.y2f.xyz
 45.131.64.204 dns.geohide.ru
@@ -352,6 +354,7 @@
 45.154.109.53 dns.ffnw.de
 45.155.37.165 cvt01.dnscry.pt
 45.155.55.111 helsh0ru5.mooo.com
+45.159.74.1 dns1.vtelecom.am
 45.172.105.23 dns.bgeneto.com
 45.192.12.54 adguard.dakerhel.shop
 45.221.114.213 maxlichuan.top
@@ -526,9 +529,13 @@
 63.32.212.172 dns.bitservices.io
 63.133.223.138 tsm01.dnscry.pt
 64.23.186.255 kdgnkjho4od8w40.americasnet.com.br
+64.29.149.113 ns1.dsl.net
 64.31.3.229 solaxy.live
 64.78.200.1 doh.dns.apple.com doh.dns.apple.com.v.aaplimg.com
 64.78.201.1 doh.dns.apple.com doh.dns.apple.com.v.aaplimg.com
+64.81.45.2 dns.lax1.speakeasy.net
+64.81.127.2 dns.dfw1.speakeasy.net
+64.81.159.2 dns.chi1.speakeasy.net
 64.110.86.188 dns.haka.se
 64.110.97.18 andychan-dns.dedyn.io
 64.110.98.11 dns.tryk.app
@@ -546,6 +553,9 @@
 66.33.60.129 arashi.net.eu.org
 66.33.60.130 arashi.net.eu.org
 66.55.159.186 dnswebvsn.com
+66.92.159.2 dns.wdc1.speakeasy.net
+66.93.87.2 dns.sea1.speakeasy.net
+66.109.229.4 dns3.dejazzd.com
 66.135.25.157 ipv4-vultr-ewr-1.edge.nextdns.io vultr-ewr-1.edge.nextdns.io
 66.175.223.143 dns.stirringphoto.com
 66.175.234.76 adguard.acrobyte.org
@@ -738,8 +748,6 @@
 88.208.224.60 ahoj.email zakaria.website
 89.32.32.32 resolver.sunet.se
 89.34.227.204 webdav.cubecloud.win
-89.38.58.131 dns.easynet.dev
-89.38.58.244 dns.easynet.dev
 89.43.174.10 zdn.ro
 89.45.227.53 digitale-gesellschaft.ch
 89.57.45.206 dns.farshidhakimy.de
@@ -806,6 +814,7 @@
 92.118.188.53 sg-sin.doh.sb
 92.145.97.78 adguard.ekhozie.dynu.net
 92.205.21.178 dns.3wv.de
+92.222.117.114 dns1.omdc.pl
 92.238.71.184 dns.chalkychalk.com
 92.243.18.84 blokuj.ujwie.co
 92.254.21.26 home27.duckdns.org
@@ -846,6 +855,7 @@
 95.111.236.127 dns.kastner-online.de
 95.131.202.105 bts01.dnscry.pt
 95.143.196.16 huv01.dnscry.pt
+95.158.129.2 ns2.novatel.bg
 95.179.134.211 apple.dns.nextdns.io chromium.dns.nextdns.io dns.nextdns.io firefox.dns.nextdns.io ipv4-vultr-ams-1.edge.nextdns.io vultr-ams-1.edge.nextdns.io
 95.179.152.253 dns.joey01245.nl
 95.179.161.138 dns.smartguard.io
@@ -1536,7 +1546,7 @@
 163.176.132.8 dns2.lezainski.com
 164.70.114.51 dns.ekinao.com
 164.90.207.7 adblockersite.com
-164.124.101.2 ns.dacom.co.kr ns.lgdacom.net
+164.124.101.2 ns.dacom.co.kr ns.lgdacom.net ns.lgtelecom.com
 164.132.7.242 dns.christerwaren.fi
 165.1.79.112 hitian.me
 165.99.131.95 sgn01.dnscry.pt
@@ -1783,6 +1793,7 @@
 185.71.138.138 wikimedia-dns.org
 185.75.241.153 adfreedns.eu
 185.75.243.80 tia01.dnscry.pt
+185.91.202.15 ns2.bonet.sk
 185.93.221.167 buh01.dnscry.pt
 185.95.218.42 dns.digitale-gesellschaft.ch dns1.digitale-gesellschaft.ch
 185.95.218.43 dns.digitale-gesellschaft.ch dns2.digitale-gesellschaft.ch
@@ -1959,6 +1970,7 @@
 195.123.212.200 rix01.dnscry.pt
 195.123.245.19 prg01.dnscry.pt
 195.186.1.110 dns1.bluewin.ch
+195.186.1.111 dns2.bluewin.ch
 195.186.4.110 dns3.bluewin.ch
 195.186.4.111 dns4.bluewin.ch
 195.201.21.251 doh.zknt.org
@@ -1980,6 +1992,7 @@
 199.58.83.33 dns.cmrg.net
 199.119.65.94 ipv4-zepto-iad-1.edge.nextdns.io zepto-iad-1.edge.nextdns.io
 199.119.137.74 nyc01.dnscry.pt
+199.166.6.5 ns.execulink.com
 200.1.123.46 dnsotls.lab.nic.cl
 200.25.16.72 edgeuno-bsb-1.edge.nextdns.io ipv4-edgeuno-bsb-1.edge.nextdns.io
 200.25.36.70 edgeuno-for-1.edge.nextdns.io ipv4-edgeuno-for-1.edge.nextdns.io
@@ -2038,6 +2051,7 @@
 208.67.222.222 dns.opendns.com dns.umbrella.com resolver1.opendns.com
 208.89.60.14 axcelx-bos-1.edge.nextdns.io ipv4-axcelx-bos-1.edge.nextdns.io
 208.91.197.46 dnsenc.com
+208.93.159.30 ns3.techpro.com
 208.110.73.75 dns.server2.tschoerner.eu
 209.38.63.194 catchen121299.top dns.daarrk.tech maqgie.xyz tujenasnaszato.xyz
 209.97.158.22 dns.wendly.com
@@ -2049,8 +2063,11 @@
 209.250.246.198 adguardhome.atakorah.com
 210.56.49.108 dns.jiyi.eu
 210.165.151.83 dns.soldier.terumi.club
+210.220.16.6 ns2.pubnetplus.ne.kr
 211.72.225.246 dnx.niko-sem.com
 211.75.183.242 agh.ero-sayhi.com
+211.115.194.1 ns1.epidc.co.kr
+211.115.194.2 ns2.epidc.co.kr
 211.115.194.3 ns3.epidc.co.kr
 211.115.194.4 ns4.epidc.co.kr
 211.115.194.5 ns5.epidc.co.kr
@@ -2060,6 +2077,7 @@
 212.60.61.246 doh.quickline.ch dot.quickline.ch
 212.60.63.246 doh.quickline.ch dot.quickline.ch
 212.64.201.171 globalcloud.ir
+212.73.140.66 ns.neterra.net
 212.80.218.72 dns.osmenoga.com
 212.91.248.136 dns2.fawz.de
 212.132.117.52 dns.peb-schmidt.de
@@ -2069,6 +2087,7 @@
 212.227.88.232 dns.fehlsprache.de
 212.227.205.78 atsilva.link dns.atsilva.link
 212.227.224.135 agh.alematho.de
+212.230.255.1 ns2.xtratelecom.es
 213.32.25.25 dns.szpadel.ovh
 213.136.13.36 doh.kooman.org
 213.142.225.9 dnstls.mobik.com
@@ -2086,6 +2105,7 @@
 213.254.182.13 roycom.win
 216.27.175.2 dns.atl1.speakeasy.net
 216.40.85.182 dns.yuzia.cc
+216.47.224.66 ns7.choiceone.net
 216.73.159.26 zal01.dnscry.pt
 216.108.234.48 dns.marasov.id
 216.120.201.105 den01.dnscry.pt
@@ -2093,7 +2113,10 @@
 216.135.0.10 ns1.communitytelephone.net
 216.150.1.129 apple.nextdns.io
 216.150.16.129 apple.nextdns.io
+216.165.129.157 ns6.dns.tds.net
 216.169.160.2 ns1.ceinetworks.com
+216.169.160.23 ns2.ceinetworks.com
+216.170.153.146 ns8.dns.tds.net
 216.189.147.50 vpsus3.pzhg.me
 216.209.3.203 doh.nukys.ca
 216.234.140.202 adg.dz.ax
