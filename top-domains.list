@@ -170,7 +170,6 @@ dns.adguard-dns.com
 dns.adguard.com
 dns.aixxycode.id
 dns.akuma-labs.duckdns.org
-dns.alekberg.net
 dns.alidns.com
 dns.anon.no
 dns.api.globus.org
@@ -223,6 +222,7 @@ dns.dns-53.us
 dns.dnsguard.pub
 dns.dnshome.de
 dns.dnswarden.com
+dns.doh.best
 dns.dremaxx.de
 dns.dyn1.de
 dns.echpochmak-club.ru
@@ -266,12 +266,14 @@ dns.lgprk.com
 dns.lobbygod.com
 dns.maitrekuc.fr
 dns.marasov.id
+dns.marbledfennec.net
 dns.mayx.eu.org
 dns.mnet-online.de
 dns.mochalka.com
 dns.molinero.dev
 dns.mullvad.net
 dns.murgi.de
+dns.nas-server.ru
 dns.neilzone.co.uk
 dns.nextdns.io
 dns.nick-slowinski.de
@@ -300,7 +302,6 @@ dns.sellan.fr
 dns.shecan.ir
 dns.silentlybren.com
 dns.sindominio.net
-dns.skrep.in
 dns.slinkyman.net
 dns.smartguard.io
 dns.soldier.terumi.club
@@ -394,6 +395,7 @@ doh.appliedprivacy.net
 doh.archuser.org
 doh.asia.dnswarden.com
 doh.beauty
+doh.best
 doh.bt.com
 doh.buzz
 doh.captnemo.in
@@ -716,7 +718,6 @@ ns.beerun.ru
 ns.dacom.co.kr
 ns.data.haus
 ns.execulink.com
-ns.lgdacom.net
 ns.mtsoln.com
 ns.neterra.net
 ns.nwps.fi

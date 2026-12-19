@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP AdGuard List
-! Version: 1797564078
+! Version: 1797650828
 !
 ! NOTE: This relies on the "$network" modifier of AdGuard!
 ! CAUTION: Does NOT work with AdGuardHome!
@@ -263,7 +263,6 @@
 38.55.119.180$network
 38.64.58.216$network
 38.175.116.128$network
-38.180.230.56$network
 38.244.0.144$network
 39.103.26.204$network
 40.76.112.230$network
@@ -594,10 +593,10 @@
 65.108.54.17$network
 65.108.246.130$network
 65.109.235.35$network
-66.33.60.129$network
 66.33.60.130$network
 66.55.159.186$network
 66.92.159.2$network
+66.92.214.119$network
 66.93.87.2$network
 66.109.229.4$network
 66.135.25.157$network
@@ -632,7 +631,9 @@
 75.119.137.239$network
 76.76.2.11$network
 76.76.2.22$network
+76.76.21.123$network
 77.24.198.209$network
+77.37.53.149$network
 77.68.29.63$network
 77.68.50.239$network
 77.68.88.220$network
@@ -891,6 +892,7 @@
 93.119.4.77$network
 93.120.11.250$network
 93.123.84.165$network
+93.127.179.21$network
 93.183.105.109$network
 93.183.106.222$network
 93.189.61.195$network
@@ -1068,6 +1070,7 @@
 104.21.6.10$network
 104.21.6.78$network
 104.21.8.54$network
+104.21.8.254$network
 104.21.10.53$network
 104.21.13.241$network
 104.21.15.141$network
@@ -1208,7 +1211,7 @@
 112.213.32.219$network
 113.142.83.132$network
 113.179.20.238$network
-114.12.13.60$network
+114.12.13.29$network
 114.33.26.67$network
 114.34.0.56$network
 114.66.33.239$network
@@ -1560,8 +1563,6 @@
 154.26.133.211$network
 154.36.164.78$network
 154.90.44.84$network
-154.212.206.56$network
-154.212.208.25$network
 154.214.107.70$network
 155.138.131.15$network
 155.138.148.63$network
@@ -1572,6 +1573,8 @@
 155.248.240.173$network
 156.225.19.22$network
 156.244.187.177$network
+156.245.33.114$network
+156.245.34.145$network
 157.20.27.79$network
 157.20.83.135$network
 157.20.105.115$network
@@ -1792,6 +1795,7 @@
 172.67.186.121$network
 172.67.187.213$network
 172.67.188.62$network
+172.67.188.222$network
 172.67.191.144$network
 172.67.193.90$network
 172.67.193.126$network

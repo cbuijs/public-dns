@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1797564078
+! Version: 1797650828
 !
 ||0ms.dev^
 ||1.0rz.space^
@@ -308,6 +308,7 @@
 ||block.abstergo.it^
 ||block.coconut.id^
 ||blocker.thethorsens.org^
+||blockerads.multimediaconcept.fr^
 ||blog.kimiblock.top^
 ||blokuj.ujwie.co^
 ||blr01.dnscry.pt^
@@ -456,7 +457,6 @@
 ||dns.akbxr.com^
 ||dns.akuma-labs.duckdns.org^
 ||dns.albony.xyz^
-||dns.alekberg.net^
 ||dns.alidns.com^
 ||dns.alloxr.info^
 ||dns.almir1904.eu^
@@ -474,7 +474,6 @@
 ||dns.api.sandbox.globuscs.info^
 ||dns.api.staging.globuscs.info^
 ||dns.api.test.globuscs.info^
-||dns.apigw.online^
 ||dns.applewebkit.dev^
 ||dns.aquilenet.fr^
 ||dns.area2.com^
@@ -613,7 +612,6 @@
 ||dns.echpochmak-club.ru^
 ||dns.eddi.net^
 ||dns.edgeburnmedia.com^
-||dns.edgy.network^
 ||dns.edison42.dev^
 ||dns.efficientdocuments.com^
 ||dns.ekinao.com^
@@ -655,6 +653,7 @@
 ||dns.frguthrie.app^
 ||dns.froth.zone^
 ||dns.fullaccesstointernet.jp.eu.org^
+||dns.furrix.zone^
 ||dns.furrydns.de^
 ||dns.futuredns.me^
 ||dns.gamban.com^
@@ -786,6 +785,7 @@
 ||dns.maitrekuc.fr^
 ||dns.maolaohei.xyz^
 ||dns.marasov.id^
+||dns.marbledfennec.net^
 ||dns.marschi.de^
 ||dns.mateo.ovh^
 ||dns.mathewakhil.online^
@@ -1470,6 +1470,7 @@
 ||httpdns.meituan.com^
 ||httpdns.platform.dbankcloud.cn^
 ||httpdns.platform.dbankcloud.com^
+||hungary.privacy-dns.pw^
 ||huv01.dnscry.pt^
 ||hydra.plan9-ns1.com^
 ||i.233py.com^
@@ -1482,8 +1483,10 @@
 ||iij.jp^
 ||ikarosalpha.xyz^
 ||iki.at9.eu^
+||imperio.top^
 ||in-blr.doh.sb^
 ||ind01.dnscry.pt^
+||india.privacy-dns.pw^
 ||ines.zfn.uni-bremen.de^
 ||inpssh.online^
 ||internetpositif.id^
@@ -1685,7 +1688,6 @@
 ||ns.dacom.co.kr^
 ||ns.data.haus^
 ||ns.execulink.com^
-||ns.lgdacom.net^
 ||ns.lgtelecom.com^
 ||ns.mtsoln.com^
 ||ns.net.kg^
@@ -1971,6 +1973,7 @@
 ||sunnygyl.com^
 ||surfbelow.com^
 ||swagatosikdar.in^
+||sweden.privacy-dns.pw^
 ||sweethome.in.eu.org^
 ||switch.ch^
 ||switzerland.privacy-dns.pw^

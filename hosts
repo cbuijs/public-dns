@@ -234,7 +234,6 @@
 38.55.119.180 resov.wehao.net
 38.64.58.216 vmrack.lexiaoyao.party
 38.175.116.128 ipv4-zepto-bru-1.edge.nextdns.io zepto-bru-1.edge.nextdns.io
-38.180.230.56 b-ii.com
 38.244.0.144 doh.beauty doh.buzz
 40.76.112.230 dohtrial.att.net
 40.83.97.172 dns.mzrme.cn
@@ -432,7 +431,7 @@
 50.116.23.147 dns.nieto.app
 50.116.40.243 adguard.jaydub.cloud
 50.116.59.251 adguard.shoupperuser.com
-51.15.69.11 dns.alekberg.net dns.apigw.online fra1.eyecay.xyz
+51.15.69.11 fra1.eyecay.xyz
 51.15.136.70 pdns1.n00b.fr
 51.15.220.253 dns.polatarasan.com.tr
 51.24.7.1 dns.easyhns.com
@@ -550,10 +549,10 @@
 65.108.54.17 dns.anon.no
 65.108.246.130 dns.musikantit.fi
 65.109.235.35 dns.dhemant.observer
-66.33.60.129 arashi.net.eu.org
 66.33.60.130 arashi.net.eu.org
 66.55.159.186 dnswebvsn.com
 66.92.159.2 dns.wdc1.speakeasy.net
+66.92.214.119 b-ii.com
 66.93.87.2 dns.sea1.speakeasy.net
 66.109.229.4 dns3.dejazzd.com
 66.135.25.157 ipv4-vultr-ewr-1.edge.nextdns.io vultr-ewr-1.edge.nextdns.io
@@ -588,7 +587,9 @@
 75.119.137.239 dns.christian.moe dns.imchristian.de
 76.76.2.11 family.freedns.controld.com freedns.controld.com p0.freedns.controld.com p1.freedns.controld.com p2.freedns.controld.com p3.freedns.controld.com uncensored.freedns.controld.com
 76.76.2.22 dns.controld.com
+76.76.21.123 arashi.net.eu.org
 77.24.198.209 3dns.eu
+77.37.53.149 blockerads.multimediaconcept.fr
 77.68.29.63 ahoj.email
 77.68.50.239 dns.connect.fail
 77.68.88.220 dns.kuuhaku.moe
@@ -825,6 +826,7 @@
 93.119.4.77 dns.jeroenvanoploo.nl
 93.120.11.250 adgx.vexnet.ro
 93.123.84.165 noadsdomain.space
+93.127.179.21 blockerads.multimediaconcept.fr
 93.183.106.222 mow01.dnscry.pt
 93.189.61.195 dns.nextdns.io ipv4-zepto-ams-2.edge.nextdns.io steering.nextdns.io zepto-ams-2.edge.nextdns.io
 93.190.126.69 doh.immerda.ch
@@ -983,11 +985,12 @@
 104.21.3.221 chuncheon.dnsovertor.cc japan.dnsovertor.cc seoul.dnsovertor.cc
 104.21.6.10 adguard.quydang.name.vn
 104.21.8.54 dns.dallinbryce.com
+104.21.8.254 imperio.top
 104.21.10.53 doh.aaaab3n.moe
 104.21.13.241 o1.lt
 104.21.15.141 dns.andreykiv.com
 104.21.15.217 ag.xuispx.xyz
-104.21.16.1 0ms.dev adguard-kartoffel.zernico.de blitz-setup.ahadns.com dns.cynthialabs.net lewsha.lol pooblet.co.za urology.wiki
+104.21.16.1 0ms.dev adguard-kartoffel.zernico.de blitz-setup.ahadns.com dns.baishiyuan.cn dns.cynthialabs.net dns.edison42.dev lewsha.lol pooblet.co.za urology.wiki
 104.21.16.173 dns.rayanbab.com
 104.21.16.249 dns.xiumu.org
 104.21.17.42 mabuktogel.creditcard
@@ -1000,7 +1003,7 @@
 104.21.27.244 mabuktogel.solutions
 104.21.28.189 adguard.dbase.in.rs
 104.21.31.58 dns-secondary.cloudnx.cloud
-104.21.32.1 0ms.dev adguard-kartoffel.zernico.de blitz-setup.ahadns.com dns.cynthialabs.net lewsha.lol pooblet.co.za urology.wiki
+104.21.32.1 0ms.dev adguard-kartoffel.zernico.de blitz-setup.ahadns.com dns.baishiyuan.cn dns.cynthialabs.net dns.edison42.dev lewsha.lol pooblet.co.za urology.wiki
 104.21.32.168 dns.rabbitdns.org family.rabbitdns.org security.rabbitdns.org
 104.21.33.14 commons.host
 104.21.34.144 adg.tshost.no
@@ -1116,7 +1119,7 @@
 112.163.234.61 2.dns.noridev.moe
 112.213.32.219 syd.adfilter.net
 113.179.20.238 tungdnsne.duckdns.org
-114.12.13.60 gustamadh.dynv6.net
+114.12.13.29 gustamadh.dynv6.net
 114.33.26.67 dns.jundev.org
 114.34.0.56 adguard.shuting.idv.tw
 114.66.33.239 dns.hujiayucc.cn
@@ -1182,8 +1185,8 @@
 129.154.217.90 kr1.ooroot.com
 129.159.221.235 adguard.nasaud.info
 129.159.250.128 dns.nbivan.es
-129.212.134.63 catchen121299.top dns.daarrk.tech maqgie.xyz tujenasnaszato.xyz
-129.212.146.52 catchen121299.top dns.daarrk.tech maqgie.xyz tujenasnaszato.xyz
+129.212.134.63 catchen121299.top dns.daarrk.tech hungary.privacy-dns.pw india.privacy-dns.pw maqgie.xyz sweden.privacy-dns.pw tujenasnaszato.xyz
+129.212.146.52 catchen121299.top dns.daarrk.tech hungary.privacy-dns.pw india.privacy-dns.pw maqgie.xyz sweden.privacy-dns.pw tujenasnaszato.xyz
 129.213.138.95 adguard.senthil.us
 129.213.160.95 adblock.benmeyer.net
 129.225.12.21 dns.aixxycode.id
@@ -1448,8 +1451,6 @@
 154.26.133.211 dns.apachez.vip
 154.36.164.78 sndkcuf.lekun.me
 154.90.44.84 secure-dns.pleumkungz.com
-154.212.206.56 dns.tracker.ink
-154.212.208.25 dns.foximao.cn
 154.214.107.70 adhome.maige.fun
 155.138.131.15 dns.kusoneko.moe
 155.138.148.63 tor.vasi.li
@@ -1460,11 +1461,13 @@
 155.248.240.173 agh.dshubham.xyz
 156.225.19.22 dns.xlhome.eu
 156.244.187.177 dns.guardmydns.com
+156.245.33.114 dns.tracker.ink
+156.245.34.145 dns.foximao.cn
 157.20.27.79 bom02.dnscry.pt
 157.20.105.115 sin03.dnscry.pt
 157.66.190.10 gw1.dns.haynetwork.id
-157.90.33.73 dns.containerpi.com droyd.top
-157.90.33.74 dns.containerpi.com droyd.top
+157.90.33.73 droyd.top
+157.90.33.74 droyd.top
 157.90.124.62 dns.brahma.world
 157.90.129.112 guard.telesterion.de
 157.131.42.41 resolver4.dns.openinternet.io
@@ -1509,7 +1512,7 @@
 160.191.182.216 blr01.dnscry.pt
 160.250.95.28 dns.hakim.one
 160.250.187.189 dns.iblockads.net
-160.251.64.80 adguard.ajinga.net atris.cyou deep-henchman-excuse.cfd do-39574-tr.xyz hfgx.shop kx-97795-tr.xyz lesuo.top myatris.sbs xholgm.top
+160.251.64.80 atris.cyou deep-henchman-excuse.cfd do-39574-tr.xyz hfgx.shop kx-97795-tr.xyz lesuo.top myatris.sbs xholgm.top
 160.251.143.197 doh.kosein.dev
 161.22.45.67 dns-family.esegece.com
 161.22.45.107 dns.esegece.com
@@ -1520,7 +1523,7 @@
 161.118.148.209 adguard.green1052.com
 161.118.224.252 dns.akashperera.online
 161.129.34.134 5g.o0o.re
-162.4.84.255 adguard.londonwebnerd.cloud cynntex.fun dns.cybertonic.tech dns.vip-kingstore.xyz sdns22.gkonuralp.com
+162.4.84.255 adguard.ajinga.net adguard.londonwebnerd.cloud cynntex.fun dns.containerpi.com dns.cybertonic.tech dns.vip-kingstore.xyz sdns22.gkonuralp.com
 162.19.65.184 dns.rjls.me
 162.19.227.251 fezgate.ovh
 162.55.56.53 dns.mfud.net
@@ -1546,7 +1549,7 @@
 163.176.132.8 dns2.lezainski.com
 164.70.114.51 dns.ekinao.com
 164.90.207.7 adblockersite.com
-164.124.101.2 ns.dacom.co.kr ns.lgdacom.net ns.lgtelecom.com
+164.124.101.2 ns.dacom.co.kr ns.lgtelecom.com
 164.132.7.242 dns.christerwaren.fi
 165.1.79.112 hitian.me
 165.99.131.95 sgn01.dnscry.pt
@@ -1665,6 +1668,7 @@
 172.67.186.121 adguard.zesi.org
 172.67.187.213 mabuktogel.cards
 172.67.188.62 ahadns.net
+172.67.188.222 imperio.top
 172.67.191.144 twoncorgi.su
 172.67.193.90 dns.npsolution.it
 172.67.193.126 doh.ccb-net.it
@@ -1703,7 +1707,7 @@
 172.235.39.146 noads.ddnsgeek.com
 172.236.122.103 dns.frguthrie.app
 172.252.236.16 dns.searom.ovh
-173.208.212.205 multi.dns.marbledfennec.net
+173.208.212.205 dns.furrix.zone dns.marbledfennec.net multi.dns.marbledfennec.net
 173.230.149.113 dns.scott-smith.us
 173.249.205.198 phx01.dnscry.pt
 173.249.208.245 us-saj-w-p-1.nashkan.net
@@ -1868,8 +1872,8 @@
 188.68.40.234 dns.grqu.de
 188.68.50.215 dukun.de
 188.81.176.219 dns.qrtz.club
-188.114.96.0 ad.innet.id adblock.opendoh.com adg-s2.delton.site adg-s3.delton.site adg.delton.site adg.khon.dev adguard.almanasports.com adguard.altgr.xyz adguard.eoghan-net.com adguard.hoangcongchuc.com adguard.jvpatel.com adguard.kasbot.net adguardaaron.com basic.bravedns.com bazooki-infra.dev beacon.fengli.love bravedns.com catdns.org cn-dns.hashtable.io comss.one dns-public.ibakerserver.pt dns.7sec.com.br dns.baishiyuan.cn dns.bmwhocking.com dns.chillstice.com dns.chriswservers.com dns.dotnet.win dns.edgy.network dns.edison42.dev dns.enzomtp.party dns.haoxuan.xyz dns.iki.my.id dns.jhangy.us dns.jstockley.com dns.mayx.eu.org dns.opendoh.com dns.paesa.es dns.pari.network dns.silentlybren.com dns.sneakypanda.org dns2.workx.dev dnsforfamily.com dnsguard.pub doh-de.blahdns.com doh-sg.blahdns.com doh.angry.im doh.asagiri.moe doh.fullhosting.ru doh.greenwood.eu.org doh.maskab.com doh.runsel.id doh.syshero.org doh.xyz easyhandshake.com free.bravedns.com freemnt.hpitto.com gztech.me home-server.store internetpositif.id kaiwu.xyz lindung.pp.ua loadlow.me lukscasino-542-tr.xyz mabuktogel.builders mabuktogel.marketing pad3w.pp.ua pm7051-br.xyz polisitogel.living polisitogel.webcam rockwell.website sudo.rm-rf.cloud sundalandia.pp.ua virga.pp.ua ys4.de
-188.114.97.0 ad.innet.id adblock.opendoh.com adg-s2.delton.site adg-s3.delton.site adg.delton.site adg.khon.dev adguard.almanasports.com adguard.altgr.xyz adguard.eoghan-net.com adguard.hoangcongchuc.com adguard.jvpatel.com adguard.kasbot.net adguardaaron.com basic.bravedns.com bazooki-infra.dev beacon.fengli.love bravedns.com catdns.org cn-dns.hashtable.io comss.one dns-public.ibakerserver.pt dns.7sec.com.br dns.baishiyuan.cn dns.bmwhocking.com dns.chillstice.com dns.chriswservers.com dns.dotnet.win dns.edgy.network dns.edison42.dev dns.enzomtp.party dns.haoxuan.xyz dns.iki.my.id dns.jhangy.us dns.jstockley.com dns.mayx.eu.org dns.opendoh.com dns.paesa.es dns.pari.network dns.silentlybren.com dns.sneakypanda.org dns2.workx.dev dnsforfamily.com dnsguard.pub doh-de.blahdns.com doh-sg.blahdns.com doh.angry.im doh.asagiri.moe doh.fullhosting.ru doh.greenwood.eu.org doh.maskab.com doh.runsel.id doh.syshero.org doh.xyz easyhandshake.com free.bravedns.com freemnt.hpitto.com gztech.me home-server.store internetpositif.id kaiwu.xyz lindung.pp.ua loadlow.me lukscasino-542-tr.xyz mabuktogel.builders mabuktogel.marketing pad3w.pp.ua pm7051-br.xyz polisitogel.living polisitogel.webcam rockwell.website sudo.rm-rf.cloud sundalandia.pp.ua virga.pp.ua ys4.de
+188.114.96.0 ad.innet.id adblock.opendoh.com adg-s2.delton.site adg-s3.delton.site adg.delton.site adg.khon.dev adguard.almanasports.com adguard.altgr.xyz adguard.eoghan-net.com adguard.hoangcongchuc.com adguard.jvpatel.com adguard.kasbot.net adguardaaron.com basic.bravedns.com bazooki-infra.dev beacon.fengli.love bravedns.com catdns.org cn-dns.hashtable.io comss.one dns-public.ibakerserver.pt dns.7sec.com.br dns.bmwhocking.com dns.chillstice.com dns.chriswservers.com dns.dotnet.win dns.enzomtp.party dns.haoxuan.xyz dns.iki.my.id dns.jhangy.us dns.jstockley.com dns.mayx.eu.org dns.opendoh.com dns.paesa.es dns.pari.network dns.silentlybren.com dns.sneakypanda.org dns2.workx.dev dnsforfamily.com dnsguard.pub doh-de.blahdns.com doh-sg.blahdns.com doh.angry.im doh.asagiri.moe doh.fullhosting.ru doh.greenwood.eu.org doh.maskab.com doh.runsel.id doh.syshero.org doh.xyz easyhandshake.com free.bravedns.com freemnt.hpitto.com gztech.me home-server.store internetpositif.id kaiwu.xyz lindung.pp.ua loadlow.me lukscasino-542-tr.xyz mabuktogel.builders mabuktogel.marketing pad3w.pp.ua pm7051-br.xyz polisitogel.living polisitogel.webcam rockwell.website sudo.rm-rf.cloud sundalandia.pp.ua virga.pp.ua ys4.de
+188.114.97.0 ad.innet.id adblock.opendoh.com adg-s2.delton.site adg-s3.delton.site adg.delton.site adg.khon.dev adguard.almanasports.com adguard.altgr.xyz adguard.eoghan-net.com adguard.hoangcongchuc.com adguard.jvpatel.com adguard.kasbot.net adguardaaron.com basic.bravedns.com bazooki-infra.dev beacon.fengli.love bravedns.com catdns.org cn-dns.hashtable.io comss.one dns-public.ibakerserver.pt dns.7sec.com.br dns.bmwhocking.com dns.chillstice.com dns.chriswservers.com dns.dotnet.win dns.enzomtp.party dns.haoxuan.xyz dns.iki.my.id dns.jhangy.us dns.jstockley.com dns.mayx.eu.org dns.opendoh.com dns.paesa.es dns.pari.network dns.silentlybren.com dns.sneakypanda.org dns2.workx.dev dnsforfamily.com dnsguard.pub doh-de.blahdns.com doh-sg.blahdns.com doh.angry.im doh.asagiri.moe doh.fullhosting.ru doh.greenwood.eu.org doh.maskab.com doh.runsel.id doh.syshero.org doh.xyz easyhandshake.com free.bravedns.com freemnt.hpitto.com gztech.me home-server.store internetpositif.id kaiwu.xyz lindung.pp.ua loadlow.me lukscasino-542-tr.xyz mabuktogel.builders mabuktogel.marketing pad3w.pp.ua pm7051-br.xyz polisitogel.living polisitogel.webcam rockwell.website sudo.rm-rf.cloud sundalandia.pp.ua virga.pp.ua ys4.de
 188.127.247.45 adguard2.stealbit.com
 188.165.20.42 doh.xcom.pro
 188.172.219.167 anexia-ams-1.edge.nextdns.io dns1.nextdns.io dns2.nextdns.io firefox.dns.nextdns.io ipv4-anexia-ams-1.edge.nextdns.io steering.nextdns.io
@@ -2025,7 +2029,7 @@
 204.9.92.87 adguard1.leadmon.net
 204.9.92.88 adguard2.leadmon.net
 204.10.79.38 doh.sunoaki.net
-204.12.237.197 multi.dns.marbledfennec.net
+204.12.237.197 dns.furrix.zone dns.marbledfennec.net multi.dns.marbledfennec.net
 204.216.154.80 dns.asterimoon.com
 206.189.197.59 webpurify.com.br
 206.189.240.157 dns.unx.io
@@ -2053,7 +2057,7 @@
 208.91.197.46 dnsenc.com
 208.93.159.30 ns3.techpro.com
 208.110.73.75 dns.server2.tschoerner.eu
-209.38.63.194 catchen121299.top dns.daarrk.tech maqgie.xyz tujenasnaszato.xyz
+209.38.63.194 catchen121299.top dns.daarrk.tech hungary.privacy-dns.pw india.privacy-dns.pw maqgie.xyz sweden.privacy-dns.pw tujenasnaszato.xyz
 209.97.158.22 dns.wendly.com
 209.135.170.51 iah01.dnscry.pt
 209.182.225.103 sea01.dnscry.pt
