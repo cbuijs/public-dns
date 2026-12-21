@@ -68,7 +68,6 @@ anexia-sao-1.edge.nextdns.io
 angry.pp.ua
 ant.dns.qwer.pw
 antivirus.bebasid.com
-anycast.censurfridns.dk
 anycast.dns.nextdns.io
 anycast.uncensoreddns.org
 apple-relay.cloudflare.com
@@ -146,9 +145,7 @@ de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
 deep-henchman-excuse.cfd
-deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
-deic-ore.anycast.censurfridns.dk
 deic-ore.anycast.uncensoreddns.org
 den01.dnscry.pt
 dfw02.dnscry.pt
@@ -181,6 +178,7 @@ dns.api.staging.globuscs.info
 dns.api.test.globuscs.info
 dns.aquilenet.fr
 dns.artikel10.org
+dns.as212683.net
 dns.atl1.speakeasy.net
 dns.bebasid.com
 dns.belnet.be
@@ -226,7 +224,6 @@ dns.dremaxx.de
 dns.dyn1.de
 dns.echpochmak-club.ru
 dns.elemental.software
-dns.eliv.kr
 dns.engineer-lib.ru
 dns.envs.net
 dns.eu-frankfurt-1.oraclecloud.com
@@ -350,6 +347,7 @@ dns2.in-berlin.de
 dns2.nemox.net
 dns2.nextdns.io
 dns2.nordvpn.com
+dns2.omdc.pl
 dns2.porteii.com
 dns3.bluewin.ch
 dns3.dejazzd.com
@@ -835,7 +833,6 @@ resolver3.absolight.net
 rethinkdns.com
 rfree1.blue-shield.at
 rfree2.blue-shield.at
-rgnet-iad.anycast.censurfridns.dk
 rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
 rix01.dnscry.pt
@@ -926,7 +923,6 @@ uncensored.freedns.controld.com
 unfiltered.adguard-dns.com
 unfiltered.dns.bebasid.com
 unfiltered.joindns4.eu
-unicast.censurfridns.dk
 unicast.uncensoreddns.org
 us-chi.doh.sb
 us-hil-w-f-1.nashkan.net
