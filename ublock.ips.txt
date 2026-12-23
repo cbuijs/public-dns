@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP uBlock Origin List
-! Version: 1797909786
+! Version: 1797996644
 !
 ! NOTE: This relies on the "$ipaddress" modifier of uBlock Origin!
 !
@@ -42,7 +42,7 @@
 *$ipaddress=3.208.216.184
 *$ipaddress=3.213.82.6
 *$ipaddress=3.213.253.185
-*$ipaddress=3.221.198.245
+*$ipaddress=3.219.186.205
 *$ipaddress=4.79.132.219
 *$ipaddress=4.150.168.57
 *$ipaddress=5.1.66.255
@@ -50,7 +50,7 @@
 *$ipaddress=5.2.75.75
 *$ipaddress=5.11.11.5
 *$ipaddress=5.11.11.11
-*$ipaddress=5.15.66.185
+*$ipaddress=5.15.64.92
 *$ipaddress=5.23.96.239
 *$ipaddress=5.75.228.192
 *$ipaddress=5.78.98.38
@@ -66,7 +66,6 @@
 *$ipaddress=5.161.104.68
 *$ipaddress=5.161.222.206
 *$ipaddress=5.175.180.171
-*$ipaddress=5.180.59.37
 *$ipaddress=5.182.115.74
 *$ipaddress=5.182.115.75
 *$ipaddress=5.188.54.250
@@ -92,6 +91,8 @@
 *$ipaddress=9.9.9.11
 *$ipaddress=9.9.9.12
 *$ipaddress=9.9.9.13
+*$ipaddress=13.36.141.205
+*$ipaddress=13.39.101.130
 *$ipaddress=13.56.167.193
 *$ipaddress=13.58.66.88
 *$ipaddress=13.89.120.251
@@ -105,7 +106,6 @@
 *$ipaddress=15.204.227.22
 *$ipaddress=15.233.21.166
 *$ipaddress=15.235.206.224
-*$ipaddress=15.236.0.157
 *$ipaddress=17.248.176.4
 *$ipaddress=17.248.176.5
 *$ipaddress=17.248.176.6
@@ -117,14 +117,15 @@
 *$ipaddress=17.248.176.70
 *$ipaddress=17.248.176.71
 *$ipaddress=17.248.176.72
-*$ipaddress=17.248.179.238
+*$ipaddress=17.248.176.73
 *$ipaddress=17.248.236.20
 *$ipaddress=17.248.236.28
 *$ipaddress=17.248.236.64
-*$ipaddress=17.248.236.65
 *$ipaddress=17.248.236.67
 *$ipaddress=17.248.236.68
+*$ipaddress=17.248.236.69
 *$ipaddress=17.253.56.113
+*$ipaddress=17.253.56.115
 *$ipaddress=17.253.56.117
 *$ipaddress=17.253.56.241
 *$ipaddress=17.253.56.243
@@ -133,12 +134,10 @@
 *$ipaddress=18.183.171.203
 *$ipaddress=18.200.70.220
 *$ipaddress=18.202.82.211
+*$ipaddress=18.204.235.85
 *$ipaddress=18.213.128.6
+*$ipaddress=18.232.199.178
 *$ipaddress=18.234.237.38
-*$ipaddress=18.238.243.107
-*$ipaddress=18.238.243.108
-*$ipaddress=18.238.243.122
-*$ipaddress=18.238.243.129
 *$ipaddress=18.252.156.1
 *$ipaddress=18.254.96.167
 *$ipaddress=20.97.30.254
@@ -175,6 +174,7 @@
 *$ipaddress=24.240.146.7
 *$ipaddress=24.240.146.8
 *$ipaddress=24.240.146.9
+*$ipaddress=27.74.116.19
 *$ipaddress=31.3.218.72
 *$ipaddress=31.13.248.149
 *$ipaddress=31.25.239.132
@@ -197,10 +197,7 @@
 *$ipaddress=34.146.42.208
 *$ipaddress=34.159.232.134
 *$ipaddress=34.171.234.178
-*$ipaddress=34.203.86.89
 *$ipaddress=34.226.54.236
-*$ipaddress=34.234.244.7
-*$ipaddress=35.181.216.247
 *$ipaddress=35.192.98.208
 *$ipaddress=35.196.13.223
 *$ipaddress=35.204.155.255
@@ -266,7 +263,6 @@
 *$ipaddress=39.103.26.204
 *$ipaddress=40.76.112.230
 *$ipaddress=40.83.97.172
-*$ipaddress=41.136.23.206
 *$ipaddress=42.2.196.30
 *$ipaddress=42.51.13.218
 *$ipaddress=42.51.41.217
@@ -279,8 +275,8 @@
 *$ipaddress=43.133.149.211
 *$ipaddress=43.154.154.162
 *$ipaddress=43.156.246.103
-*$ipaddress=43.161.224.5
-*$ipaddress=43.161.254.162
+*$ipaddress=43.164.136.110
+*$ipaddress=43.164.138.85
 *$ipaddress=43.166.165.248
 *$ipaddress=43.169.13.124
 *$ipaddress=43.169.14.124
@@ -293,10 +289,8 @@
 *$ipaddress=43.202.170.41
 *$ipaddress=43.224.180.137
 *$ipaddress=43.228.213.161
-*$ipaddress=44.196.141.187
-*$ipaddress=44.198.18.99
 *$ipaddress=44.206.90.74
-*$ipaddress=44.215.228.95
+*$ipaddress=44.208.83.180
 *$ipaddress=44.232.93.239
 *$ipaddress=45.8.146.108
 *$ipaddress=45.8.146.110
@@ -344,7 +338,7 @@
 *$ipaddress=45.79.248.146
 *$ipaddress=45.80.209.55
 *$ipaddress=45.82.120.61
-*$ipaddress=45.86.93.22
+*$ipaddress=45.86.93.131
 *$ipaddress=45.86.125.58
 *$ipaddress=45.86.125.59
 *$ipaddress=45.86.162.110
@@ -358,6 +352,7 @@
 *$ipaddress=45.125.0.26
 *$ipaddress=45.125.211.11
 *$ipaddress=45.127.34.167
+*$ipaddress=45.129.181.164
 *$ipaddress=45.131.64.204
 *$ipaddress=45.132.244.20
 *$ipaddress=45.133.75.122
@@ -374,6 +369,7 @@
 *$ipaddress=45.142.233.169
 *$ipaddress=45.142.244.191
 *$ipaddress=45.142.247.194
+*$ipaddress=45.144.49.133
 *$ipaddress=45.144.164.68
 *$ipaddress=45.144.172.45
 *$ipaddress=45.145.226.197
@@ -404,7 +400,7 @@
 *$ipaddress=46.101.110.57
 *$ipaddress=46.102.156.180
 *$ipaddress=46.105.30.65
-*$ipaddress=46.124.106.15
+*$ipaddress=46.124.103.240
 *$ipaddress=46.165.221.100
 *$ipaddress=46.165.252.147
 *$ipaddress=46.224.208.209
@@ -455,9 +451,9 @@
 *$ipaddress=49.13.56.8
 *$ipaddress=49.13.60.236
 *$ipaddress=49.13.95.125
+*$ipaddress=49.13.231.3
 *$ipaddress=49.159.112.157
 *$ipaddress=49.212.198.36
-*$ipaddress=49.212.198.51
 *$ipaddress=49.212.207.51
 *$ipaddress=49.212.235.34
 *$ipaddress=49.212.235.44
@@ -507,7 +503,7 @@
 *$ipaddress=51.222.211.186
 *$ipaddress=51.250.2.11
 *$ipaddress=51.255.173.230
-*$ipaddress=52.1.230.3
+*$ipaddress=52.0.110.246
 *$ipaddress=52.29.2.17
 *$ipaddress=52.44.95.120
 *$ipaddress=52.54.99.121
@@ -529,19 +525,26 @@
 *$ipaddress=54.64.104.154
 *$ipaddress=54.77.124.213
 *$ipaddress=54.79.3.18
+*$ipaddress=54.84.240.235
 *$ipaddress=54.90.232.69
 *$ipaddress=54.146.8.158
+*$ipaddress=54.152.205.66
+*$ipaddress=54.158.110.114
 *$ipaddress=54.169.113.231
 *$ipaddress=54.172.110.180
 *$ipaddress=54.179.148.101
 *$ipaddress=54.187.149.240
-*$ipaddress=54.210.187.79
+*$ipaddress=54.192.138.54
+*$ipaddress=54.192.138.59
+*$ipaddress=54.192.138.124
+*$ipaddress=54.192.138.129
+*$ipaddress=54.198.149.34
 *$ipaddress=54.223.159.81
 *$ipaddress=54.224.16.96
-*$ipaddress=54.227.219.252
 *$ipaddress=54.227.238.208
 *$ipaddress=54.236.202.24
 *$ipaddress=54.243.117.197
+*$ipaddress=54.243.199.162
 *$ipaddress=54.244.24.58
 *$ipaddress=57.128.197.194
 *$ipaddress=57.128.237.78
@@ -570,7 +573,6 @@
 *$ipaddress=63.133.223.138
 *$ipaddress=64.23.186.255
 *$ipaddress=64.29.149.113
-*$ipaddress=64.31.3.229
 *$ipaddress=64.78.200.1
 *$ipaddress=64.78.201.1
 *$ipaddress=64.81.45.2
@@ -588,7 +590,6 @@
 *$ipaddress=65.21.240.125
 *$ipaddress=65.21.252.201
 *$ipaddress=65.21.253.73
-*$ipaddress=65.108.54.17
 *$ipaddress=65.108.246.130
 *$ipaddress=65.109.235.35
 *$ipaddress=66.33.60.130
@@ -675,8 +676,8 @@
 *$ipaddress=79.143.240.77
 *$ipaddress=79.143.240.79
 *$ipaddress=79.143.240.81
-*$ipaddress=79.184.12.179
 *$ipaddress=79.212.241.42
+*$ipaddress=79.229.140.79
 *$ipaddress=79.250.78.210
 *$ipaddress=80.67.169.12
 *$ipaddress=80.67.169.40
@@ -727,8 +728,9 @@
 *$ipaddress=82.180.145.196
 *$ipaddress=82.212.92.69
 *$ipaddress=82.221.134.26
+*$ipaddress=83.5.110.139
 *$ipaddress=83.31.242.249
-*$ipaddress=83.33.212.36
+*$ipaddress=83.33.146.73
 *$ipaddress=83.61.97.172
 *$ipaddress=83.110.6.204
 *$ipaddress=83.137.41.8
@@ -746,19 +748,18 @@
 *$ipaddress=83.238.211.59
 *$ipaddress=84.16.252.138
 *$ipaddress=84.17.46.49
-*$ipaddress=84.17.46.54
 *$ipaddress=84.33.12.158
 *$ipaddress=84.104.237.102
 *$ipaddress=84.116.46.22
 *$ipaddress=84.116.46.23
 *$ipaddress=84.183.57.251
+*$ipaddress=84.191.62.136
 *$ipaddress=85.11.124.186
 *$ipaddress=85.28.47.94
-*$ipaddress=85.90.197.7
 *$ipaddress=85.90.207.199
 *$ipaddress=85.189.66.219
 *$ipaddress=85.195.238.28
-*$ipaddress=85.195.238.31
+*$ipaddress=85.195.238.67
 *$ipaddress=85.214.236.96
 *$ipaddress=85.215.39.92
 *$ipaddress=85.215.156.33
@@ -790,7 +791,6 @@
 *$ipaddress=87.212.227.161
 *$ipaddress=87.250.251.101
 *$ipaddress=87.251.87.31
-*$ipaddress=87.253.131.216
 *$ipaddress=88.87.69.93
 *$ipaddress=88.97.52.255
 *$ipaddress=88.99.37.221
@@ -811,7 +811,6 @@
 *$ipaddress=89.57.45.206
 *$ipaddress=89.58.3.251
 *$ipaddress=89.58.12.246
-*$ipaddress=89.58.18.85
 *$ipaddress=89.58.59.189
 *$ipaddress=89.98.172.5
 *$ipaddress=89.101.251.228
@@ -867,6 +866,7 @@
 *$ipaddress=91.217.76.98
 *$ipaddress=91.217.86.4
 *$ipaddress=91.219.215.227
+*$ipaddress=91.231.182.202
 *$ipaddress=91.239.27.199
 *$ipaddress=91.239.100.100
 *$ipaddress=92.4.85.87
@@ -898,8 +898,6 @@
 *$ipaddress=93.183.106.222
 *$ipaddress=93.189.61.195
 *$ipaddress=93.190.126.69
-*$ipaddress=93.200.16.235
-*$ipaddress=93.231.21.52
 *$ipaddress=94.16.111.86
 *$ipaddress=94.16.116.146
 *$ipaddress=94.16.117.107
@@ -921,7 +919,6 @@
 *$ipaddress=94.142.242.248
 *$ipaddress=94.143.138.26
 *$ipaddress=94.183.238.101
-*$ipaddress=94.184.27.46
 *$ipaddress=94.198.41.235
 *$ipaddress=94.198.159.3
 *$ipaddress=94.228.173.77
@@ -957,12 +954,14 @@
 *$ipaddress=96.45.119.24
 *$ipaddress=96.106.7.234
 *$ipaddress=96.113.151.145
+*$ipaddress=98.94.251.33
 *$ipaddress=99.79.182.170
 *$ipaddress=99.80.192.194
 *$ipaddress=99.83.224.181
 *$ipaddress=99.164.139.169
 *$ipaddress=100.29.119.37
 *$ipaddress=100.48.129.251
+*$ipaddress=100.52.77.186
 *$ipaddress=101.3.132.36
 *$ipaddress=101.6.6.6
 *$ipaddress=101.34.229.193
@@ -970,6 +969,7 @@
 *$ipaddress=101.198.192.33
 *$ipaddress=101.198.193.29
 *$ipaddress=101.236.69.43
+*$ipaddress=102.113.72.26
 *$ipaddress=102.202.192.108
 *$ipaddress=102.216.79.237
 *$ipaddress=102.222.106.96
@@ -1159,6 +1159,7 @@
 *$ipaddress=104.200.18.74
 *$ipaddress=104.200.67.194
 *$ipaddress=104.204.69.84
+*$ipaddress=104.204.70.2
 *$ipaddress=104.219.250.37
 *$ipaddress=104.225.129.106
 *$ipaddress=104.234.231.239
@@ -1199,8 +1200,8 @@
 *$ipaddress=109.234.34.80
 *$ipaddress=109.236.119.2
 *$ipaddress=109.236.120.2
-*$ipaddress=109.250.197.91
-*$ipaddress=109.250.204.250
+*$ipaddress=109.250.197.252
+*$ipaddress=109.250.205.33
 *$ipaddress=111.20.254.35
 *$ipaddress=111.88.96.56
 *$ipaddress=111.88.96.57
@@ -1226,7 +1227,6 @@
 *$ipaddress=116.203.32.217
 *$ipaddress=116.203.57.216
 *$ipaddress=116.203.72.235
-*$ipaddress=116.203.84.65
 *$ipaddress=116.203.104.203
 *$ipaddress=116.203.135.71
 *$ipaddress=116.204.197.27
@@ -1257,7 +1257,6 @@
 *$ipaddress=128.93.162.64
 *$ipaddress=128.127.104.108
 *$ipaddress=128.140.15.70
-*$ipaddress=128.140.45.83
 *$ipaddress=128.140.89.73
 *$ipaddress=128.140.110.120
 *$ipaddress=128.210.6.106
@@ -1535,7 +1534,6 @@
 *$ipaddress=152.67.2.100
 *$ipaddress=152.67.57.143
 *$ipaddress=152.67.73.25
-*$ipaddress=152.67.75.165
 *$ipaddress=152.67.78.158
 *$ipaddress=152.67.92.127
 *$ipaddress=152.69.185.118
@@ -1723,7 +1721,6 @@
 *$ipaddress=170.39.224.134
 *$ipaddress=170.205.38.235
 *$ipaddress=170.249.237.154
-*$ipaddress=171.233.238.203
 *$ipaddress=172.64.41.3
 *$ipaddress=172.64.41.4
 *$ipaddress=172.64.41.5
@@ -1848,7 +1845,6 @@
 *$ipaddress=174.138.21.128
 *$ipaddress=174.138.29.175
 *$ipaddress=175.24.154.66
-*$ipaddress=175.45.182.179
 *$ipaddress=176.9.1.117
 *$ipaddress=176.9.7.46
 *$ipaddress=176.9.25.158
@@ -1870,14 +1866,14 @@
 *$ipaddress=176.123.10.105
 *$ipaddress=176.123.163.193
 *$ipaddress=176.124.207.144
-*$ipaddress=176.129.20.79
+*$ipaddress=176.167.178.145
 *$ipaddress=176.240.93.158
 *$ipaddress=177.54.145.131
 *$ipaddress=177.177.83.64
 *$ipaddress=177.177.83.83
 *$ipaddress=177.177.83.84
 *$ipaddress=178.20.42.213
-*$ipaddress=178.22.122.100
+*$ipaddress=178.22.122.101
 *$ipaddress=178.33.118.153
 *$ipaddress=178.63.116.152
 *$ipaddress=178.104.93.25
@@ -1902,6 +1898,7 @@
 *$ipaddress=178.162.231.69
 *$ipaddress=178.162.231.73
 *$ipaddress=178.208.3.9
+*$ipaddress=178.208.15.171
 *$ipaddress=178.209.51.242
 *$ipaddress=178.216.201.128
 *$ipaddress=178.248.239.174
@@ -1909,10 +1906,9 @@
 *$ipaddress=179.237.86.112
 *$ipaddress=179.253.255.139
 *$ipaddress=179.254.134.187
-*$ipaddress=182.8.211.231
+*$ipaddress=182.8.212.222
 *$ipaddress=182.40.70.12
 *$ipaddress=183.171.200.162
-*$ipaddress=184.197.48.174
 *$ipaddress=185.5.248.218
 *$ipaddress=185.16.60.194
 *$ipaddress=185.17.2.160
@@ -1929,8 +1925,7 @@
 *$ipaddress=185.44.82.150
 *$ipaddress=185.44.82.158
 *$ipaddress=185.47.221.200
-*$ipaddress=185.49.141.38
-*$ipaddress=185.51.200.1
+*$ipaddress=185.51.200.2
 *$ipaddress=185.55.243.152
 *$ipaddress=185.64.79.5
 *$ipaddress=185.66.143.178
@@ -1948,7 +1943,6 @@
 *$ipaddress=185.95.219.173
 *$ipaddress=185.99.133.112
 *$ipaddress=185.106.95.78
-*$ipaddress=185.106.96.210
 *$ipaddress=185.107.80.84
 *$ipaddress=185.111.159.59
 *$ipaddress=185.111.188.46
@@ -1995,6 +1989,7 @@
 *$ipaddress=185.228.168.10
 *$ipaddress=185.228.168.168
 *$ipaddress=185.228.232.102
+*$ipaddress=185.229.190.147
 *$ipaddress=185.231.100.106
 *$ipaddress=185.233.200.156
 *$ipaddress=185.234.52.87
@@ -2004,6 +1999,7 @@
 *$ipaddress=185.242.177.7
 *$ipaddress=185.242.177.8
 *$ipaddress=185.243.23.117
+*$ipaddress=185.243.49.148
 *$ipaddress=185.244.27.136
 *$ipaddress=185.245.97.150
 *$ipaddress=185.245.236.4
@@ -2047,7 +2043,6 @@
 *$ipaddress=192.64.119.64
 *$ipaddress=192.64.119.107
 *$ipaddress=192.64.119.252
-*$ipaddress=192.71.218.121
 *$ipaddress=192.99.125.129
 *$ipaddress=192.99.125.157
 *$ipaddress=192.99.139.168
@@ -2080,7 +2075,6 @@
 *$ipaddress=193.122.103.253
 *$ipaddress=193.122.119.120
 *$ipaddress=193.123.35.151
-*$ipaddress=193.123.64.47
 *$ipaddress=193.123.255.236
 *$ipaddress=193.138.81.80
 *$ipaddress=193.142.58.115
@@ -2121,6 +2115,7 @@
 *$ipaddress=194.191.24.42
 *$ipaddress=194.195.249.156
 *$ipaddress=194.225.152.10
+*$ipaddress=194.225.152.12
 *$ipaddress=194.242.2.2
 *$ipaddress=194.242.2.3
 *$ipaddress=194.242.2.4
@@ -2131,6 +2126,7 @@
 *$ipaddress=195.4.132.2
 *$ipaddress=195.12.48.171
 *$ipaddress=195.34.133.133
+*$ipaddress=195.35.113.73
 *$ipaddress=195.38.160.7
 *$ipaddress=195.72.60.66
 *$ipaddress=195.80.119.99
@@ -2263,6 +2259,7 @@
 *$ipaddress=212.73.140.66
 *$ipaddress=212.80.218.72
 *$ipaddress=212.91.248.136
+*$ipaddress=212.92.105.20
 *$ipaddress=212.132.117.52
 *$ipaddress=212.132.127.99
 *$ipaddress=212.185.200.25
@@ -2285,7 +2282,6 @@
 *$ipaddress=213.183.86.9
 *$ipaddress=213.188.209.115
 *$ipaddress=213.196.191.96
-*$ipaddress=213.199.49.11
 *$ipaddress=213.202.211.221
 *$ipaddress=213.226.127.98
 *$ipaddress=213.227.173.235
@@ -2300,8 +2296,8 @@
 *$ipaddress=216.120.201.105
 *$ipaddress=216.128.181.13
 *$ipaddress=216.135.0.10
-*$ipaddress=216.150.1.129
-*$ipaddress=216.150.16.129
+*$ipaddress=216.150.1.65
+*$ipaddress=216.150.16.65
 *$ipaddress=216.165.129.157
 *$ipaddress=216.169.160.2
 *$ipaddress=216.169.160.23
@@ -2313,8 +2309,8 @@
 *$ipaddress=216.238.105.217
 *$ipaddress=216.245.140.20
 *$ipaddress=216.250.97.148
-*$ipaddress=217.0.43.66
 *$ipaddress=217.0.43.146
+*$ipaddress=217.0.43.162
 *$ipaddress=217.12.221.61
 *$ipaddress=217.69.4.29
 *$ipaddress=217.91.179.72
@@ -2349,7 +2345,7 @@
 *$ipaddress=220.77.190.228
 *$ipaddress=220.132.163.223
 *$ipaddress=220.135.223.18
-*$ipaddress=220.143.12.117
+*$ipaddress=220.143.27.203
 *$ipaddress=220.158.234.161
 *$ipaddress=221.131.165.165
 *$ipaddress=222.99.114.172
