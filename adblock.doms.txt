@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" DOMAIN AdBlock List
-! Version: 1797996644
+! Version: 1798082458
 !
 ||0ms.dev^
 ||1.0rz.space^
@@ -1699,6 +1699,7 @@
 ||ns1.recursive.dnsbycomodo.com^
 ||ns1.sotelips.net^
 ||ns1.transtelecom.net^
+||ns1.xena.ad^
 ||ns10.pasionporelruido.net^
 ||ns2.4netguides.org^
 ||ns2.bonet.sk^
