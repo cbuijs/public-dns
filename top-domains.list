@@ -384,7 +384,6 @@ doh.abraservice.xyz
 doh.angry.im
 doh.applied-privacy.net
 doh.appliedprivacy.net
-doh.archuser.org
 doh.asia.dnswarden.com
 doh.beauty
 doh.best
@@ -569,6 +568,7 @@ httpdns.huaweicloud.com
 httpdns.meituan.com
 httpdns.platform.dbankcloud.cn
 httpdns.platform.dbankcloud.com
+hungary.privacy-dns.pw
 huv01.dnscry.pt
 hydra.plan9-ns1.com
 i.233py.com
@@ -580,6 +580,7 @@ ihctw.synology.me
 iij.jp
 in-blr.doh.sb
 ind01.dnscry.pt
+india.privacy-dns.pw
 ines.zfn.uni-bremen.de
 internetpositif.id
 iow-dns.bitdefender.net
@@ -644,6 +645,7 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kz-pav-w-p-1.nashkan.net
+las-vegas.privacy-dns.pw
 las01.dnscry.pt
 lastentarvike.fi
 lax.core.access.zznet.fun
@@ -658,6 +660,7 @@ lis02.dnscry.pt
 llk01.dnscry.pt
 lon01.dnscry.pt
 los02.dnscry.pt
+luxembourg.privacy-dns.pw
 mad01.dnscry.pt
 mail.data.haus
 man01.dnscry.pt
@@ -701,7 +704,6 @@ nrt.core.access.zznet.fun
 nrusimha.crabdance.com
 ns.00dani.me
 ns.beerun.ru
-ns.dacom.co.kr
 ns.data.haus
 ns.execulink.com
 ns.kaluga.net
@@ -823,6 +825,7 @@ rfree1.blue-shield.at
 rfree2.blue-shield.at
 rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
+romania.privacy-dns.pw
 root.hagezi.org
 router.comss.one
 rpz-public-resolver1.rrdns.pch.net
@@ -872,8 +875,10 @@ sto01.dnscry.pt
 sto02.dnscry.pt
 sukidayo.eu.org
 sundalandia.pp.ua
+sweden.privacy-dns.pw
 sweethome.in.eu.org
 switch.ch
+switzerland.privacy-dns.pw
 syd.adfilter.net
 syd.core.access.zznet.fun
 syd02.dnscry.pt
@@ -906,6 +911,7 @@ unfiltered.adguard-dns.com
 unfiltered.dns.bebasid.com
 unfiltered.joindns4.eu
 unicast.uncensoreddns.org
+united-arab-emirates.privacy-dns.pw
 us-chi.doh.sb
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
