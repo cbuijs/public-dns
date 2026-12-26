@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: "PUBLIC-DNS" IP uBlock Origin List
-! Version: 1798168857
+! Version: 1798255267
 !
 ! NOTE: This relies on the "$ipaddress" modifier of uBlock Origin!
 !
@@ -734,7 +734,6 @@
 *$ipaddress=83.61.97.172
 *$ipaddress=83.110.6.204
 *$ipaddress=83.137.41.8
-*$ipaddress=83.137.41.9
 *$ipaddress=83.138.55.186
 *$ipaddress=83.141.64.88
 *$ipaddress=83.143.112.169
@@ -1698,7 +1697,6 @@
 *$ipaddress=168.95.1.1
 *$ipaddress=168.95.192.1
 *$ipaddress=168.110.204.40
-*$ipaddress=168.119.27.54
 *$ipaddress=168.138.26.232
 *$ipaddress=168.138.28.223
 *$ipaddress=168.138.32.189
@@ -2240,11 +2238,9 @@
 *$ipaddress=209.250.246.198
 *$ipaddress=210.56.49.108
 *$ipaddress=210.165.151.83
-*$ipaddress=210.220.16.6
 *$ipaddress=211.72.225.246
 *$ipaddress=211.75.183.242
 *$ipaddress=211.115.194.1
-*$ipaddress=211.115.194.2
 *$ipaddress=211.115.194.3
 *$ipaddress=211.115.194.4
 *$ipaddress=211.115.194.5
@@ -2257,7 +2253,6 @@
 *$ipaddress=212.60.61.246
 *$ipaddress=212.60.63.246
 *$ipaddress=212.64.201.171
-*$ipaddress=212.73.140.66
 *$ipaddress=212.80.218.72
 *$ipaddress=212.91.248.136
 *$ipaddress=212.92.105.20

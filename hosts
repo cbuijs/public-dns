@@ -681,7 +681,6 @@
 83.61.97.172 home.azagra.dev
 83.110.6.204 inpssh.online www.inpssh.online
 83.137.41.8 dns1.nemox.net
-83.137.41.9 dns2.nemox.net
 83.138.55.186 vie01.dnscry.pt
 83.141.64.88 1.rdnls.ru
 83.143.112.169 softpirws.space
@@ -1540,7 +1539,7 @@
 163.176.132.8 dns2.lezainski.com
 164.70.114.51 dns.ekinao.com
 164.90.207.7 adblockersite.com
-164.124.101.2 ns.lgdacom.net ns.lgtelecom.com
+164.124.101.2 ns.lgdacom.net
 164.132.7.242 dns.christerwaren.fi
 165.1.79.112 hitian.me
 165.99.131.95 sgn01.dnscry.pt
@@ -1565,7 +1564,6 @@
 168.95.1.1 dns.hinet.net
 168.95.192.1 dns.hinet.net
 168.110.204.40 agh3.server.my.id
-168.119.27.54 dns1.8sdc.de
 168.138.26.232 orau.lz0724.com
 168.138.28.223 dns.meeo.win
 168.138.32.189 jpdns.cola16.app
@@ -2051,11 +2049,9 @@
 209.250.246.198 adguardhome.atakorah.com
 210.56.49.108 dns.jiyi.eu
 210.165.151.83 dns.soldier.terumi.club
-210.220.16.6 ns2.pubnetplus.ne.kr
 211.72.225.246 dnx.niko-sem.com
 211.75.183.242 agh.ero-sayhi.com
 211.115.194.1 ns1.epidc.co.kr
-211.115.194.2 ns2.epidc.co.kr
 211.115.194.3 ns3.epidc.co.kr
 211.115.194.4 ns4.epidc.co.kr
 211.115.194.5 ns5.epidc.co.kr
@@ -2065,7 +2061,6 @@
 212.60.61.246 doh.quickline.ch dot.quickline.ch
 212.60.63.246 doh.quickline.ch dot.quickline.ch
 212.64.201.171 globalcloud.ir
-212.73.140.66 ns.neterra.net
 212.80.218.72 dns.osmenoga.com
 212.91.248.136 dns2.fawz.de
 212.92.105.20 solaxy.live
